@@ -18,7 +18,7 @@ CATS = [
     ("literature", "Literatura i sztuka", "Books & art"), ("general", "Wiedza ogólna", "General knowledge"),
 ]
 # These two logos include the brand name, so only the symbol is shown.
-CROP = {"adidas": "0 3 24 13.2", "citroen": "0 1 24 15.3"}
+CROP = {"adidas": "0 3 24 12", "citroen": "0 1 24 15.3"}
 errors = []
 
 def parse(cat):
