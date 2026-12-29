@@ -32,6 +32,16 @@ export const signUp = async (email, password, nickname) =>
 export const signInGoogle = async () =>
   check(await sb.auth.signInWithOAuth({ provider: "google", options: { redirectTo: home() } }));
 
+/** Asks Supabase whether Google is switched on, so the button never leads to an error page. */
+let google;
+export const googleEnabled = () => (google ??= (async () => {
+  const { supabaseUrl, supabaseAnonKey } = window.QUIZERS_CONFIG;
+  try {
+    const res = await fetch(`${supabaseUrl}/auth/v1/settings`, { headers: { apikey: supabaseAnonKey } });
+    return res.ok && (await res.json()).external?.google === true;
+  } catch { return false; }
+})());
+
 export const resetPassword = async (email) =>
   check(await sb.auth.resetPasswordForEmail(email, { redirectTo: home() }));
 

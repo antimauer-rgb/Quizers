@@ -69,6 +69,10 @@ function authScreen(mode = "login") {
     try { await fn(); }
     catch (e) { toast(e.code === "invalid_credentials" ? t("badLogin") : e.message || t("error")); }
   };
+  const google = h("div", { hidden: true },
+    h("button", { class: "btn ghost", type: "button", onclick: () => run(auth.signInGoogle) }, t("google")),
+    h("p", { class: "or" }, t("or")));
+  auth.googleEnabled().then((on) => { google.hidden = !on; });
   const submit = (e) => {
     e.preventDefault();
     run(async () => {
@@ -81,8 +85,7 @@ function authScreen(mode = "login") {
     h("img", { src: "assets/icons/icon-192.png", alt: "Quizers", width: 112, height: 112, class: "logo" }),
     h("h1", {}, "Quizers"),
     h("p", { class: "muted" }, t("tagline")),
-    h("button", { class: "btn ghost", type: "button", onclick: () => run(auth.signInGoogle) }, t("google")),
-    h("p", { class: "or" }, t("or")),
+    google,
     h("form", { onsubmit: submit }, nick, email, pass,
       h("button", { class: "btn" }, t(register ? "register" : "login"))),
     h("button", { class: "link", onclick: () => authScreen(register ? "login" : "register") }, t(register ? "haveAccount" : "noAccount")),
