@@ -20,7 +20,7 @@ python3 -m http.server 8000
 3. Google: w Google Cloud Console utwórz *OAuth client ID* typu *Web application* z adresem zwrotnym
    `https://hepfsnxxtwgixhafrpaf.supabase.co/auth/v1/callback`, a potem wklej Client ID i Secret
    w Supabase → Authentication → Sign In / Providers → Google.
-4. Goście: Authentication → Sign In / Providers → włącz *Allow anonymous sign-ins*. Bez tego gość gra tylko lokalnie, bez pokoi i rankingu.
+4. Goście grają w pokojach bez konta i bez ustawiania czegokolwiek. Opcjonalnie: Authentication → Sign In / Providers → *Allow anonymous sign-ins* dodaje ich też do rankingu.
 
 `js/config.js` zawiera tylko publiczny klucz `publishable`. Klucza `service_role` / `secret` nigdy tam nie wpisuj.
 

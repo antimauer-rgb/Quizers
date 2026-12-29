@@ -30,7 +30,7 @@ export function createDuel(ui) {
   }
 
   function lobby() {
-    if (db.isLocal()) return show(h("section", { class: "card" }, h("h1", {}, t("duel")), h("p", { class: "muted" }, t("duelOnline"))));
+    if (db.demo) return show(h("section", { class: "card" }, h("h1", {}, t("duel")), h("p", { class: "muted" }, t("duelOnline"))));
     const cat = h("select", { "aria-label": t("category") },
       ui.categories().map((c) => h("option", { value: c.id }, c.name[lang])));
     const level = h("select", { "aria-label": t("level") }, [0, 1, 2, 3].map((l) => h("option", { value: l }, t(`l${l}`))));
@@ -55,7 +55,7 @@ export function createDuel(ui) {
 
   async function enter(code) {
     leave();
-    if (db.isLocal()) return lobby();
+    if (db.demo) return lobby();
     const mine = session;
     show(h("p", { class: "muted center" }, "…"));
     try {

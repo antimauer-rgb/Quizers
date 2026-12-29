@@ -2,10 +2,16 @@ const cfg = window.QUIZERS_CONFIG || {};
 export const demo = !(cfg.supabaseUrl && cfg.supabaseAnonKey);
 export const sb = demo ? null : window.supabase.createClient(cfg.supabaseUrl, cfg.supabaseAnonKey);
 
-// A guest without an online session keeps results in this browser only.
-let localGuest = false;
-export const setLocalGuest = (on) => { localGuest = on; };
-export const isLocal = () => demo || localGuest;
+// A guest without an account keeps results in this browser only, but can play in rooms.
+let guest = null; // { id: secret known only to this browser, nickname }
+export function setLocalGuest(nickname) {
+  if (!nickname) { guest = null; return; }
+  const KEY = "quizers.guestId";
+  const id = localStorage.getItem(KEY) || crypto.randomUUID();
+  localStorage.setItem(KEY, id);
+  guest = { id, nickname };
+}
+export const isLocal = () => demo || !!guest;
 
 const DEMO_KEY = "quizers.demoResults";
 const demoRows = () => {
@@ -41,7 +47,8 @@ export async function leaderboard(category) {
 
 /** Calls one of the online room functions and returns the room state. */
 export async function room(fn, args) {
-  const { data, error } = await sb.rpc(fn, args);
+  const who = guest && { p_guest: guest.id, ...(["create_room", "join_room"].includes(fn) && { p_nick: guest.nickname }) };
+  const { data, error } = await sb.rpc(fn, { ...args, ...who });
   if (error) throw error;
   return data;
 }

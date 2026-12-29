@@ -12,7 +12,7 @@ export async function initAuth(onChange) {
   // Subscribe first: the recovery event fires while the client reads the link from the URL.
   sb.auth.onAuthStateChange((event, session) => {
     if (!session && user?.localGuest) return;
-    if (session) { localStorage.removeItem(GUEST_KEY); setLocalGuest(false); }
+    if (session) { localStorage.removeItem(GUEST_KEY); setLocalGuest(null); }
     const before = user?.id;
     user = session?.user || null;
     if (event === "PASSWORD_RECOVERY") recovering = true;
@@ -50,7 +50,7 @@ export const googleEnabled = async () => (await enabled()).google === true;
 
 const GUEST_KEY = "quizers.guest";
 
-/** Online guest (ranking and rooms work) when Supabase allows it, otherwise a guest of this browser. */
+/** Guest with a temporary account (ranking works) when Supabase allows it, otherwise a guest of this browser. Rooms work for both. */
 export async function signInGuest(onChange) {
   const nickname = guestNick();
   if ((await enabled()).anonymous_users) {
@@ -64,7 +64,7 @@ export async function signInGuest(onChange) {
 
 function useLocalGuest(nickname) {
   user = { id: "guest", nickname, localGuest: true };
-  setLocalGuest(true);
+  setLocalGuest(nickname);
 }
 
 export const resetPassword = async (email) =>
@@ -78,7 +78,7 @@ export const changePassword = async (password) => {
 export async function signOut(onChange) {
   if (!user?.localGuest) return check(await sb.auth.signOut());
   localStorage.removeItem(GUEST_KEY);
-  setLocalGuest(false);
+  setLocalGuest(null);
   user = null;
   onChange();
 }
