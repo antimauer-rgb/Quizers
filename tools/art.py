@@ -1,4 +1,5 @@
 """Generates the category illustrations (SVG). Run: python3 tools/art.py"""
+import base64
 from pathlib import Path
 OUT = Path(__file__).resolve().parent.parent / "assets" / "categories"
 
@@ -17,6 +18,11 @@ STARS = """<g fill="#fff"><circle cx="38" cy="52" r="3" opacity=".5"/><circle cx
 <ellipse cx="200" cy="262" rx="140" ry="13" fill="#0a0524" opacity=".4"/>"""
 g = lambda body, t="": f'<g filter="url(#s)"' + (f' transform="{t}"' if t else "") + f">{body}</g>"
 shine = lambda d, w=6: f'<path d="{d}" fill="none" stroke="#fff" stroke-width="{w}" stroke-linecap="round" opacity=".6"/>'
+
+def logo(name, x, y, w, h):
+    """Embeds an official logo from assets/franchises unchanged."""
+    data = base64.b64encode((OUT.parent / "franchises" / f"{name}.svg").read_bytes()).decode()
+    return f'<image x="{x}" y="{y}" width="{w}" height="{h}" href="data:image/svg+xml;base64,{data}"/>'
 
 ART = {
 "history": ("#8a4fd0", "#2b1160",
@@ -62,9 +68,7 @@ ART = {
   + g('<path d="M56 154c50-18 96-10 134 14v90c-38-22-84-28-134-12z" fill="url(#w)"/><path d="M324 154c-50-18-96-10-134 14v90c38-22 84-28 134-12z" fill="url(#w)"/><path d="M190 168v90" stroke="#8f80cf" stroke-width="5"/><g stroke="#8f80cf" stroke-width="5" stroke-linecap="round" fill="none" opacity=".7"><path d="M78 176c30-6 60-2 90 12M78 198c30-6 60-2 90 12M78 220c30-6 60-2 90 12M302 176c-30-6-60-2-90 12M302 198c-30-6-60-2-90 12"/></g>')
   + g('<path d="M62 52c62 0 106 34 114 104-54 0-96-34-114-104z" fill="url(#c)"/><path d="M76 64c42 30 76 74 116 142" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>')),
 "heroes": ("#e2344a", "#2a0d5e",
-  g('<path d="M200 18l24 42 44-24-6 50 50 2-32 38 46 20-46 22 28 42-50-4 2 48-44-26-20 46-22-46-42 26 2-48-50 4 28-42-46-22 46-20-32-38 50-2-6-50 44 24z" fill="url(#y)"/>')
-  + g('<path d="M146 176 92 262h216l-54-86z" fill="url(#c)"/><path d="M140 262c0-44 16-74 60-74s60 30 60 74z" fill="url(#v)"/><path d="m200 208 30 16-8 30-22 14-22-14-8-30z" fill="url(#y)"/><path d="m206 216-20 26h12l-6 20 22-28h-12z" fill="#fff"/>'
-      '<circle cx="200" cy="128" r="54" fill="#ffd9b8"/><path d="M146 126c-4-40 22-62 54-62s58 22 54 62c-14-20-34-26-54-26s-40 6-54 26z" fill="#3a1c6e"/><path d="M148 120c30-10 74-10 104 0 2 22-12 34-28 32-12-2-18-10-24-10s-12 8-24 10c-16 2-30-10-28-32z" fill="url(#t)"/><ellipse cx="176" cy="132" rx="11" ry="8" fill="#fff"/><ellipse cx="224" cy="132" rx="11" ry="8" fill="#fff"/><path d="M184 164q16 12 32 0" stroke="#a8433f" stroke-width="5" fill="none" stroke-linecap="round"/>')),
+  g(logo("marvel", 60, 36, 280, 113)) + g(logo("dc", 60, 164, 104, 104)) + g(logo("star-wars", 180, 168, 160, 97))),
 "brands": ("#2aa7d8", "#2c1470",
   g('<rect x="70" y="60" width="116" height="116" rx="28" fill="url(#c)"/><path d="m108 92 52 26-52 28z" fill="#fff"/>')
   + g('<rect x="214" y="60" width="116" height="116" rx="28" fill="url(#t)"/><circle cx="258" cy="118" r="25" fill="none" stroke="#fff" stroke-width="11"/><circle cx="288" cy="118" r="25" fill="none" stroke="#fff" stroke-width="11"/>')

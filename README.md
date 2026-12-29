@@ -35,4 +35,4 @@ Safari → Udostępnij → „Do ekranu początkowego”. Aplikacja otwiera się
 ## Dobrze wiedzieć
 
 - Wynik liczy przeglądarka. Baza odrzuca niemożliwe wyniki, ale zdeterminowany gracz może oszukać ranking.
-- Logotypy marek pochodzą z [Simple Icons](https://simpleicons.org) (pliki CC0). Znaki towarowe należą do właścicieli.
+- Logotypy marek pochodzą z [Simple Icons](https://simpleicons.org) (pliki CC0). Logo Marvela, DC i Star Wars: Wikimedia Commons (`assets/franchises/`). Znaki towarowe należą do właścicieli.
