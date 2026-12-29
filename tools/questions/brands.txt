@@ -48,3 +48,153 @@
 3|soundcloud|SoundCloud|Spotify;Deezer;Tidal|Serwis powstał w Berlinie.|The service was developed in Berlin.
 3|shazam|Shazam|Spotify;Skype;SoundCloud|Aplikacja rozpoznaje utwory.|The app identifies songs.
 3|ubuntu|Ubuntu|Debian;Fedora;Linux Mint|Znak to krąg ludzi widziany z góry.|The mark is a circle of people seen from above.
+1|ferrari|Ferrari|Porsche;Lamborghini;Maserati|Czarny koń pochodzi z samolotu włoskiego asa lotnictwa.|The horse came from the plane of an Italian flying ace.
+1|mercedes|Mercedes-Benz|BMW;Audi;Opel|Trzy ramiona to ląd, woda i powietrze.|The three points stand for land, sea and air.
+1|honda|Honda|Hyundai;Mazda;Suzuki|Firma zaczynała od motocykli.|The company began with motorcycles.
+2|mazda|Mazda|Honda;Subaru;Infiniti|Znak przypomina skrzydła w kształcie litery M.|The mark is a pair of wings shaped like an M.
+2|opel|Opel|Škoda;Seat;Peugeot|Poziomy piorun to „Blitz”.|The lightning bolt is the "Blitz".
+2|seat|Seat|Škoda;Suzuki;Dacia|Marka pochodzi z Hiszpanii.|The brand comes from Spain.
+2|dacia|Dacia|Lada;Škoda;Seat|Rumuńska marka należy do Renault.|This Romanian brand belongs to Renault.
+2|subaru|Subaru|Mazda;Toyota;Kia|Gwiazdy to gromada Plejad.|The stars are the Pleiades cluster.
+2|suzuki|Suzuki|Seat;Honda;Nissan|Litera S jest tu ostra jak ostrze.|It is a sharp-edged letter S.
+2|maserati|Maserati|Ferrari;Alfa Romeo;Bugatti|Trójząb wzięto z fontanny Neptuna w Bolonii.|The trident comes from Neptune's fountain in Bologna.
+3|bentley|Bentley|Aston Martin;Mini;Rolls-Royce|Skrzydła otaczają literę B.|Wings surround the letter B.
+3|rollsroyce|Rolls-Royce|Bentley;Jaguar;Cadillac|Podwójne R to inicjał obu założycieli.|The double R stands for both founders.
+3|bugatti|Bugatti|Maserati;Pagani;Koenigsegg|EB to inicjały Ettore Bugattiego.|EB are Ettore Bugatti's initials.
+3|cadillac|Cadillac|Lincoln;Buick;Chrysler|Tarcza to herb założyciela Detroit.|The shield is the arms of Detroit's founder.
+3|infiniti|Infiniti|Lexus;Acura;Mazda|To luksusowa marka Nissana.|It is Nissan's luxury brand.
+3|acura|Acura|Lexus;Infiniti;Genesis|To luksusowa marka Hondy.|It is Honda's luxury brand.
+3|husqvarna|Husqvarna|Stihl;Yamaha;KTM|Znak to widok na lufę: firma robiła broń.|It shows a gun barrel end: the firm once made weapons.
+2|johndeere|John Deere|Caterpillar;Ursus;New Holland|Jeleń jest na zielonych traktorach.|The deer is on green tractors.
+2|yamahamotorcorporation|Yamaha|Honda;Kawasaki;Suzuki|To trzy kamertony: firma robi też instrumenty.|These are three tuning forks: it also makes instruments.
+2|lufthansa|Lufthansa|LOT;KLM;Swiss|Żuraw w locie powstał już w 1918 roku.|The flying crane dates from 1918.
+2|ryanair|Ryanair|Wizz Air;easyJet;Aer Lingus|To irlandzka harfa.|It is the Irish harp.
+3|turkishairlines|Turkish Airlines|Lufthansa;Emirates;Air France|Znak przedstawia dziką gęś w locie.|It shows a wild goose in flight.
+3|qatarairways|Qatar Airways|Emirates;Etihad;Gulf Air|To głowa oryksa, zwierzęcia narodowego Kataru.|It is the head of an oryx, Qatar's national animal.
+3|britishairways|British Airways|Delta;Air France;Iberia|Wstęga nazywa się Speedmarque.|The ribbon is called the Speedmarque.
+1|amazon|Amazon|eBay;Allegro;AliExpress|Strzałka prowadzi od A do Z i jest uśmiechem.|The arrow runs from A to Z and makes a smile.
+1|applemusic|Apple Music|Tidal;Deezer;YouTube Music|Serwis ruszył w 2015 roku.|The service began in 2015.
+2|youtubemusic|YouTube Music|Apple Music;Deezer;Spotify|Trójkąt play leży tu w kółku.|A play triangle sits inside a circle.
+3|deezer|Deezer|Tidal;Spotify;SoundCloud|Serwis pochodzi z Francji.|The service comes from France.
+3|tidal|Tidal|Deezer;Dropbox;Bandcamp|Rozgłos dał mu Jay-Z.|Jay-Z made it famous.
+3|audible|Audible|Storytel;Kindle;Deezer|To serwis z audiobookami Amazona.|It is Amazon's audiobook service.
+2|beatsbydre|Beats|JBL;Sony;Bose|Litera b wygląda jak głowa w słuchawkach.|The letter b looks like a head wearing headphones.
+2|newbalance|New Balance|Nike;Asics;Under Armour|Litera N jest na bokach butów.|The N is on the side of the shoes.
+2|reebok|Reebok|Puma;Fila;Umbro|Nazwa pochodzi od antylopy.|The name comes from an antelope.
+1|jordan|Jordan|Nike;Adidas;Champion|To sylwetka skaczącego koszykarza.|It is the outline of a leaping basketball player.
+2|nba|NBA|NFL;MLB;NHL|Wzorem sylwetki był Jerry West.|The figure is modelled on Jerry West.
+2|premierleague|Premier League|La Liga;Bundesliga;Serie A|Lew w koronie jest tu od początku ligi.|The crowned lion has been here since the league began.
+1|nintendoswitch|Nintendo Switch|PlayStation;Xbox;Steam|To dwa odłączane kontrolery.|It shows the two detachable controllers.
+1|roblox|Roblox|Minecraft;Fortnite;Unity|Gracze sami tworzą tu gry.|Players make their own games here.
+2|atari|Atari|Sega;Commodore;Nintendo|Znak nazywa się „Fuji”.|The mark is nicknamed "Fuji".
+2|ubisoft|Ubisoft|EA;Rockstar;Activision|Wydaje „Assassin's Creed”.|It publishes "Assassin's Creed".
+2|leagueoflegends|League of Legends|Valorant;Dota 2;Fortnite|Grę stworzyło Riot Games.|Riot Games made it.
+2|valorant|Valorant|Overwatch;Apex Legends;Fortnite|To strzelanka Riot Games.|It is a shooter from Riot Games.
+2|counterstrike|Counter-Strike|Call of Duty;Battlefield;Valorant|Zaczynał jako mod do „Half-Life”.|It began as a "Half-Life" mod.
+3|riotgames|Riot Games|Epic Games;Blizzard;Valve|Pięść to znak twórców „League of Legends”.|The fist belongs to the makers of "League of Legends".
+2|razer|Razer|Logitech;Corsair;Alienware|To trzy splecione węże.|They are three entwined snakes.
+2|unity|Unity|Unreal Engine;Godot;Blender|To popularny silnik gier.|It is a popular game engine.
+3|unrealengine|Unreal Engine|Unity;Godot;Ubisoft|Stworzyła go firma Epic Games.|Epic Games created it.
+3|godotengine|Godot|Unity;Android;Blender|Darmowy silnik nazwano od sztuki Becketta.|This free engine is named after Beckett's play.
+1|pepsi|Pepsi|Coca-Cola;Fanta;7UP|Kolory pochodzą z czasów II wojny światowej.|The colours date from World War II.
+2|tacobell|Taco Bell|KFC;Subway;Burger King|Dzwon to żart z nazwiska Glena Bella.|The bell plays on the name of Glen Bell.
+2|carrefour|Carrefour|Auchan;Leclerc;Tesco|Biała litera C kryje się między strzałkami.|A white C hides between the arrows.
+2|target|Target|Walmart;Costco;IKEA|Nazwa znaczy po angielsku „cel”.|The logo is a bullseye.
+3|deliveroo|Deliveroo|Uber Eats;Glovo;Wolt|To głowa kangura.|It is a kangaroo's head.
+3|unilever|Unilever|Nestlé;P&G;Danone|Litera U składa się z 25 małych ikon.|The U is made of 25 little icons.
+1|bitcoin|Bitcoin|Ethereum;Dogecoin;Litecoin|Pierwszy blok powstał w styczniu 2009 roku.|The first block was made in January 2009.
+2|ethereum|Ethereum|Bitcoin;Cardano;Litecoin|Założył go między innymi Vitalik Buterin.|Vitalik Buterin was a co-founder.
+2|dogecoin|Dogecoin|Bitcoin;Litecoin;Tether|Zaczęło się od mema z psem shiba inu.|It began with a Shiba Inu dog meme.
+3|litecoin|Litecoin|Dogecoin;Tether;Cardano|Nazywano go srebrem przy złocie bitcoina.|It was called the silver to Bitcoin's gold.
+3|cardano|Cardano|Ethereum;Tether;Binance|Nazwa pochodzi od matematyka Girolama Cardano.|It is named after the mathematician Girolamo Cardano.
+3|tether|Tether|Cardano;Bitcoin;Binance|Jego kurs ma się trzymać dolara.|Its price is meant to follow the dollar.
+3|binance|Binance|Coinbase;Kraken;Cardano|To jedna z największych giełd kryptowalut.|It is one of the largest crypto exchanges.
+1|paypal|PayPal|Visa;Revolut;Stripe|To dwie nałożone litery P.|It is two overlapping letter Ps.
+2|revolut|Revolut|PayPal;N26;Wise|Firma powstała w Londynie w 2015 roku.|The company started in London in 2015.
+2|shopify|Shopify|Etsy;WooCommerce;eBay|Na tej platformie stawia się sklepy.|Online shops are built on it.
+1|linkedin|LinkedIn|Indeed;Facebook;Xing|To serwis zawodowy należący do Microsoftu.|It is a professional network owned by Microsoft.
+1|twitter|Twitter|Telegram;Snapchat;Tumblr|Ptak nazywał się Larry.|The bird was called Larry.
+1|threads|Threads|Instagram;Bluesky;Mastodon|Należy do Mety i ruszył w 2023 roku.|It belongs to Meta and began in 2023.
+2|mastodon|Mastodon|Bluesky;Threads;Discord|Serwis nazwano od krewnego słonia.|It is named after a relative of the elephant.
+2|tumblr|Tumblr|Trello;Twitter;Pinterest|To serwis blogowy z 2007 roku.|It is a blogging site from 2007.
+2|quora|Quora|Reddit;Stack Overflow;Medium|Ludzie zadają tu pytania.|People ask questions here.
+2|signal|Signal|Viber;Telegram;WhatsApp|To szyfrowany komunikator.|It is an encrypted messenger.
+1|skype|Skype|Zoom;Viber;Teams|Microsoft zamknął go w 2025 roku.|Microsoft closed it in 2025.
+2|viber|Viber|Signal;WhatsApp;Skype|Fioletowy dymek kryje słuchawkę.|The purple bubble holds a phone.
+2|wechat|WeChat|WhatsApp;Line;Messenger|To najpopularniejszy komunikator w Chinach.|It is China's most popular messenger.
+1|tinder|Tinder|Bumble;Badoo;Hinge|Płomień pasuje do nazwy „hubka”.|The flame fits the word "tinder".
+2|vimeo|Vimeo|YouTube;Dailymotion;Twitch|Nazwa to anagram słowa „movie”.|The name is an anagram of "movie".
+3|flickr|Flickr|Pinterest;500px;Instagram|W oryginale jedna kropka jest niebieska, a druga różowa.|In the real logo one dot is blue and the other pink.
+2|strava|Strava|Garmin;Fitbit;Komoot|Nazwa znaczy po szwedzku „dążyć”.|The name is Swedish for "strive".
+2|patreon|Patreon|Kickstarter;PayPal;OnlyFans|Fani wspierają tu twórców co miesiąc.|Fans support creators here every month.
+3|kickstarter|Kickstarter|Patreon;Indiegogo;Klarna|Tu zbiera się pieniądze na nowe projekty.|People raise money for new projects here.
+3|deviantart|DeviantArt|Behance;Dribbble;ArtStation|To galeria internetowych artystów od 2000 roku.|It has been an online art gallery since 2000.
+3|dribbble|Dribbble|Behance;Figma;Flickr|Piłka do koszykówki pasuje do nazwy.|The basketball fits the name.
+1|google|Google|Bing;Yahoo;GitHub|W oryginale litera G ma cztery kolory.|The real G has four colours.
+1|gmail|Gmail|Outlook;Proton Mail;Yahoo Mail|Koperta tworzy literę M.|The envelope forms an M.
+1|googlemaps|Google Maps|Waze;Uber;Yanosik|Pinezka trafiła nawet do muzeum MoMA.|The pin is even in the MoMA collection.
+2|googletranslate|Google Translate|DeepL;Duolingo;Google Drive|Obok litery G jest chiński znak.|A Chinese character stands beside the G.
+2|waze|Waze|Google Maps;Snapchat;Yanosik|Kierowcy ostrzegają tu innych.|Drivers warn each other here.
+1|microsoft|Microsoft|Google;IBM;Adobe|W oryginale każdy kwadrat ma inny kolor.|In the real logo each square has its own colour.
+2|microsoftedge|Microsoft Edge|Firefox;Safari;Opera|Znak przypomina falę i literę e.|It looks like a wave and a letter e.
+2|microsoftteams|Microsoft Teams|Zoom;Slack;Skype|Program służy do spotkań online.|It is used for online meetings.
+1|meta|Meta|Alphabet;OpenAI;Oculus|Znak przypomina symbol nieskończoności.|It resembles the infinity sign.
+2|opera|Opera|Firefox;Vivaldi;Oracle|Przeglądarka pochodzi z Norwegii.|The browser comes from Norway.
+2|brave|Brave|Vivaldi;Firefox;Opera|Lew strzeże prywatności.|The lion guards your privacy.
+2|duckduckgo|DuckDuckGo|Brave;Bing;Ecosia|Kaczka nazywa się Dax.|The duck is called Dax.
+3|vivaldi|Vivaldi|Opera;Brave;Chromium|Założył ją współtwórca Opery.|A co-founder of Opera started it.
+1|openai|OpenAI|DeepMind;Anthropic;Meta|Firma stworzyła ChatGPT.|The company made ChatGPT.
+2|notion|Notion|Evernote;Obsidian;Trello|To notatki i bazy danych w jednym.|It combines notes and databases.
+2|evernote|Evernote|Notion;Todoist;Obsidian|Słoń podobno nigdy nie zapomina.|Elephants are said never to forget.
+2|trello|Trello|Asana;Jira;Notion|Znak to tablica z kartami.|The mark is a board with cards.
+2|slack|Slack|Discord;Microsoft Teams;Zoom|Kształt pochodzi od znaku #.|The shape comes from the # sign.
+2|figma|Figma|Canva;Sketch;Adobe XD|Projektuje się w niej aplikacje.|Apps are designed in it.
+3|jira|Jira|Trello;Asana;Monday|Nazwa pochodzi od japońskiego imienia Godzilli.|The name comes from the Japanese for Godzilla.
+3|obsidian|Obsidian|Notion;Evernote;OneNote|Kryształ to wulkaniczne szkło.|The crystal is volcanic glass.
+1|wikipedia|Wikipedia|WordPress;Wiktionary;Britannica|Litera W trafiła też na kulę z puzzli.|The site's other symbol is a puzzle globe.
+2|wordpress|WordPress|Wix;Drupal;Wikipedia|Działa na nim ogromna część stron internetowych.|A huge share of websites runs on it.
+3|squarespace|Squarespace|Wix;Shopify;Webflow|To kreator stron internetowych.|It is a website builder.
+2|react|React|Angular;Vue.js;Svelte|Znak wygląda jak atom.|The mark looks like an atom.
+3|angular|Angular|React;Vue.js;Ember|Rozwija go Google.|Google develops it.
+3|vuedotjs|Vue.js|React;Svelte;Angular|Stworzył go Evan You.|Evan You created it.
+3|svelte|Svelte|React;Vue.js;Solid|Nazwa znaczy „smukły”.|The name means slim.
+2|javascript|JavaScript|Java;Python;TypeScript|To język stron internetowych.|It is the language of web pages.
+3|typescript|TypeScript|JavaScript;PHP;Dart|Stworzył go Microsoft.|Microsoft created it.
+3|nodedotjs|Node.js|Deno;Bun;npm|Uruchamia JavaScript poza przeglądarką.|It runs JavaScript outside the browser.
+3|swift|Swift|Kotlin;Dart;Rust|Jerzyk to po angielsku „swift”. Język stworzyło Apple.|The swift is a fast bird. Apple made the language.
+3|kotlin|Kotlin|Swift;Java;Scala|Nazwano go od wyspy koło Petersburga.|It is named after an island near Saint Petersburg.
+3|ruby|Ruby|Rust;Python;Perl|Nazwa znaczy „rubin”.|The mark is a red gemstone.
+3|rust|Rust|Go;Ruby;C++|Maskotką jest krab Ferris.|Its mascot is Ferris the crab.
+3|postgresql|PostgreSQL|MongoDB;MySQL;SQLite|Słoń bazy danych nazywa się Slonik.|The database's elephant is called Slonik.
+2|gitlab|GitLab|GitHub;Bitbucket;Firefox|To głowa lisa.|It is a fox's head.
+2|stackoverflow|Stack Overflow|Quora;GitHub;Reddit|Programiści szukają tu odpowiedzi.|Programmers look for answers here.
+3|jupyter|Jupyter|Anaconda;Colab;RStudio|Znak to planeta z księżycami.|The mark is a planet with moons.
+3|vercel|Vercel|Netlify;Heroku;Cloudflare|To sam czarny trójkąt.|It is just a black triangle.
+3|netlify|Netlify|Vercel;Cloudflare;GitHub|Na nim działa też ta strona.|This very site runs on it.
+3|cloudflare|Cloudflare|Netlify;AWS;OneDrive|Przyspiesza i chroni strony.|It speeds up and protects websites.
+3|kubernetes|Kubernetes|Docker;Terraform;Ansible|Nazwa znaczy po grecku „sternik”.|The name is Greek for helmsman.
+3|tailwindcss|Tailwind CSS|Bootstrap;Sass;Bulma|To gotowe klasy do wyglądu stron.|It offers ready-made styling classes.
+3|bootstrap|Bootstrap|Tailwind CSS;Foundation;Bulma|Powstał w Twitterze.|It was created at Twitter.
+3|debian|Debian|Ubuntu;Fedora;Gentoo|Wersje mają imiona postaci z „Toy Story”.|Its versions are named after "Toy Story" characters.
+3|fedora|Fedora|Red Hat;Debian;openSUSE|Nazwano ją od kapelusza.|It is named after a hat.
+3|archlinux|Arch Linux|Debian;Manjaro;Gentoo|Fani mówią „I use Arch, btw”.|Fans say "I use Arch, btw".
+3|linuxmint|Linux Mint|Ubuntu;openSUSE;Zorin|Nazwa znaczy „mięta”.|The name refers to the mint plant.
+3|redhat|Red Hat|Fedora;SUSE;Oracle|Firmę kupiło IBM.|IBM bought the company.
+2|raspberrypi|Raspberry Pi|Arduino;BlackBerry;Apple|To malina i mały, tani komputer.|A raspberry marks this small, cheap computer.
+3|arduino|Arduino|Raspberry Pi;Intel;Infineon|Znak nieskończoności kryje plus i minus.|The infinity sign holds a plus and a minus.
+1|netflix|Netflix|HBO Max;Disney+;Prime Video|Litera N wygląda jak wstążka.|The N looks like a ribbon.
+3|crunchyroll|Crunchyroll|Netflix;Funimation;Viki|To serwis z anime.|It is an anime streaming service.
+3|letterboxd|Letterboxd|IMDb;Filmweb;Trakt|Kinomani oceniają tu filmy.|Film fans rate films here.
+3|rottentomatoes|Rotten Tomatoes|Metacritic;IMDb;Letterboxd|Zły film dostaje zgniłego pomidora.|A bad film gets a rotten tomato.
+2|vlcmediaplayer|VLC|Winamp;QuickTime;KMPlayer|To pachołek drogowy.|It is a traffic cone.
+3|obsstudio|OBS Studio|Streamlabs;Audacity;XSplit|Tym programem nagrywa się ekran i nadaje na żywo.|It records the screen and streams live.
+2|audacity|Audacity|Ableton;FL Studio;Shazam|To darmowy edytor dźwięku.|It is a free sound editor.
+2|blender|Blender|Maya;Unity;Cinema 4D|To darmowy program do grafiki 3D.|It is a free 3D graphics program.
+3|gimp|GIMP|Photoshop;Inkscape;Krita|Zwierzak nazywa się Wilber.|The creature is called Wilber.
+3|inkscape|Inkscape|Illustrator;GIMP;Krita|To darmowy program do grafiki wektorowej.|It is a free vector graphics program.
+1|duolingo|Duolingo|Tripadvisor;Memrise;Babbel|Sowa nazywa się Duo.|The owl is called Duo.
+2|tripadvisor|Tripadvisor|Duolingo;Booking;Airbnb|Sowa nazywa się Ollie.|The owl is called Ollie.
+2|nvidia|NVIDIA|AMD;Intel;Razer|Zielone oko jest na kartach graficznych.|The green eye is found on graphics cards.
+2|huawei|Huawei|Xiaomi;Oppo;Honor|Znak przypomina kwiat.|The mark looks like a flower.
+2|xiaomi|Xiaomi|Huawei;Motorola;OnePlus|MI to skrót „Mobile Internet”.|MI stands for "Mobile Internet".
+2|motorola|Motorola|Nokia;Xiaomi;McDonald's|Litera M przypomina skrzydła nietoperza.|The M is nicknamed the "batwing".

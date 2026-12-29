@@ -48,3 +48,153 @@
 3|Kto był strażnikiem Hadesu w mitologii greckiej, mającym trzy głowy?|Cerber;Hydra;Chimera;Minotaur|Pies pilnował, by zmarli nie uciekli.|Which three-headed creature guarded Hades?|Cerberus;Hydra;Chimera;Minotaur|The dog kept the dead from leaving.
 3|Jaki jest najstarszy uniwersytet w Polsce?|Uniwersytet Jagielloński;Uniwersytet Warszawski;Uniwersytet Wrocławski;Uniwersytet im. Adama Mickiewicza|Założył go Kazimierz Wielki w 1364 roku.|What is the oldest university in Poland?|Jagiellonian University;University of Warsaw;University of Wrocław;Adam Mickiewicz University|Casimir the Great founded it in 1364.
 3|Ile zer ma polski miliard?|9;6;12;10|Po angielsku to „billion”, stąd częste pomyłki.|How many zeros are in one billion (short scale)?|=|In Polish it is called "miliard".
+1|Jaka jest waluta kraju: Wielka Brytania?|Funt szterling;Frank;Rubel;Rupia|Płaci się tam walutą: Funt szterling.|What is the currency of the United Kingdom?|Pound sterling;Franc;Ruble;Rupee|People pay in the Pound sterling there.
+1|Jaka jest waluta kraju: Stany Zjednoczone?|Dolar;Rupia;Juan;Hrywna|Płaci się tam walutą: Dolar.|What is the currency of the United States?|Dollar;Rupee;Yuan;Hryvnia|People pay in the Dollar there.
+1|Jaka jest waluta kraju: Szwajcaria?|Frank;Funt szterling;Lira;Korona|Płaci się tam walutą: Frank.|What is the currency of Switzerland?|Franc;Pound sterling;Lira;Koruna|People pay in the Franc there.
+1|Jaka jest waluta kraju: Czechy?|Korona;Frank;Rupia;Rubel|Płaci się tam walutą: Korona.|What is the currency of Czechia?|Koruna;Franc;Rupee;Ruble|People pay in the Koruna there.
+1|Jaka jest waluta kraju: Węgry?|Forint;Frank;Korona;Funt szterling|Płaci się tam walutą: Forint.|What is the currency of Hungary?|Forint;Franc;Koruna;Pound sterling|People pay in the Forint there.
+2|Jaka jest waluta kraju: Ukraina?|Hrywna;Forint;Funt szterling;Frank|Płaci się tam walutą: Hrywna.|What is the currency of Ukraine?|Hryvnia;Forint;Pound sterling;Franc|People pay in the Hryvnia there.
+1|Jaka jest waluta kraju: Rosja?|Rubel;Forint;Juan;Korona|Płaci się tam walutą: Rubel.|What is the currency of Russia?|Ruble;Forint;Yuan;Koruna|People pay in the Ruble there.
+2|Jaka jest waluta kraju: Indie?|Rupia;Won;Korona;Lira|Płaci się tam walutą: Rupia.|What is the currency of India?|Rupee;Won;Koruna;Lira|People pay in the Rupee there.
+1|Jaka jest waluta kraju: Chiny?|Juan;Hrywna;Real;Lira|Płaci się tam walutą: Juan.|What is the currency of China?|Yuan;Hryvnia;Real;Lira|People pay in the Yuan there.
+2|Jaka jest waluta kraju: Turcja?|Lira;Rubel;Forint;Won|Płaci się tam walutą: Lira.|What is the currency of Turkey?|Lira;Ruble;Forint;Won|People pay in the Lira there.
+2|Jaka jest waluta kraju: Korea Południowa?|Won;Juan;Rubel;Szekel|Płaci się tam walutą: Won.|What is the currency of South Korea?|Won;Yuan;Ruble;Shekel|People pay in the Won there.
+2|Jaka jest waluta kraju: Rumunia?|Lej;Lira;Juan;Won|Płaci się tam walutą: Lej.|What is the currency of Romania?|Leu;Lira;Yuan;Won|People pay in the Leu there.
+2|Jaka jest waluta kraju: Brazylia?|Real;Bat;Juan;Peso|Płaci się tam walutą: Real.|What is the currency of Brazil?|Real;Baht;Yuan;Peso|People pay in the Real there.
+2|Jaka jest waluta kraju: Meksyk?|Peso;Szekel;Lira;Won|Płaci się tam walutą: Peso.|What is the currency of Mexico?|Peso;Shekel;Lira;Won|People pay in the Peso there.
+2|Jaka jest waluta kraju: Izrael?|Szekel;Rand;Lej;Lira|Płaci się tam walutą: Szekel.|What is the currency of Israel?|Shekel;Rand;Leu;Lira|People pay in the Shekel there.
+3|Jaka jest waluta kraju: RPA?|Rand;Won;Peso;Dong|Płaci się tam walutą: Rand.|What is the currency of South Africa?|=|People pay in the Rand there.
+3|Jaka jest waluta kraju: Tajlandia?|Bat;Rand;Dong;Real|Płaci się tam walutą: Bat.|What is the currency of Thailand?|Baht;Rand;Dong;Real|People pay in the Baht there.
+3|Jaka jest waluta kraju: Wietnam?|Dong;Szekel;Tenge;Dirham|Płaci się tam walutą: Dong.|What is the currency of Vietnam?|Dong;Shekel;Tenge;Dirham|People pay in the Dong there.
+3|Jaka jest waluta kraju: Gruzja?|Lari;Tenge;Szekel;Lek|Płaci się tam walutą: Lari.|What is the currency of Georgia?|Lari;Tenge;Shekel;Lek|People pay in the Lari there.
+3|Jaka jest waluta kraju: Maroko?|Dirham;Tenge;Lari;Szekel|Płaci się tam walutą: Dirham.|What is the currency of Morocco?|Dirham;Tenge;Lari;Shekel|People pay in the Dirham there.
+3|Jaka jest waluta kraju: Kazachstan?|Tenge;Lari;Szekel;Rand|Płaci się tam walutą: Tenge.|What is the currency of Kazakhstan?|Tenge;Lari;Shekel;Rand|People pay in the Tenge there.
+3|Jaka jest waluta kraju: Albania?|Lek;Bat;Szekel;Dirham|Płaci się tam walutą: Lek.|What is the currency of Albania?|Lek;Baht;Shekel;Dirham|People pay in the Lek there.
+1|Kim w mitologii jest bóg morza u Greków?|Posejdon;Apollo;Ikar;Tezeusz|Ma trójząb.|Who in mythology is this: the Greek god of the sea?|Poseidon;Apollo;Icarus;Theseus|He carries a trident.
+1|Kim w mitologii jest bogini miłości u Greków?|Afrodyta;Hera;Meduza;Atena|Rzymianie nazywali ją Wenus.|Who in mythology is this: the Greek goddess of love?|Aphrodite;Hera;Medusa;Athena|The Romans called her Venus.
+1|Kim w mitologii jest bogini mądrości u Greków?|Atena;Meduza;Hera;Artemida|Urodziła się z głowy Zeusa.|Who in mythology is this: the Greek goddess of wisdom?|Athena;Medusa;Hera;Artemis|She was born from Zeus's head.
+1|Kim w mitologii jest bóg podziemi u Greków?|Hades;Hermes;Tezeusz;Herakles|Porwał Persefonę.|Who in mythology is this: the Greek god of the underworld?|Hades;Hermes;Theseus;Heracles|He abducted Persephone.
+1|Kim w mitologii jest posłaniec bogów w skrzydlatych sandałach?|Hermes;Apollo;Dionizos;Hefajstos|Rzymianie nazywali go Merkurym.|Who in mythology is this: the messenger god with winged sandals?|Hermes;Apollo;Dionysus;Hephaestus|The Romans called him Mercury.
+2|Kim w mitologii jest bóg wina u Greków?|Dionizos;Apollo;Hades;Hefajstos|Rzymianie nazywali go Bachusem.|Who in mythology is this: the Greek god of wine?|Dionysus;Apollo;Hades;Hephaestus|The Romans called him Bacchus.
+2|Kim w mitologii jest bóg słońca, muzyki i wróżb u Greków?|Apollo;Dionizos;Ikar;Tezeusz|Jego wyrocznia była w Delfach.|Who in mythology is this: the Greek god of music and prophecy?|Apollo;Dionysus;Icarus;Theseus|His oracle was at Delphi.
+2|Kim w mitologii jest bogini łowów u Greków?|Artemida;Hera;Afrodyta;Atena|Była siostrą bliźniaczką Apolla.|Who in mythology is this: the Greek goddess of the hunt?|Artemis;Hera;Aphrodite;Athena|She was Apollo's twin.
+2|Kim w mitologii jest bóg ognia i kowal bogów?|Hefajstos;Ikar;Hermes;Herakles|Wykuł zbroję Achillesa.|Who in mythology is this: the god of fire and smith of the gods?|Hephaestus;Icarus;Hermes;Heracles|He forged Achilles's armour.
+1|Kim w mitologii jest żona Zeusa?|Hera;Meduza;Artemida;Afrodyta|Była też jego siostrą.|Who in mythology is this: the wife of Zeus?|Hera;Medusa;Artemis;Aphrodite|She was also his sister.
+1|Kim w mitologii jest heros, który wykonał 12 prac?|Herakles;Apollo;Ikar;Hermes|Zaczął od lwa nemejskiego.|Who in mythology is this: the hero of the twelve labours?|Heracles;Apollo;Icarus;Hermes|He began with the Nemean lion.
+1|Kim w mitologii jest ten, kto ukradł bogom ogień dla ludzi?|Prometeusz;Apollo;Hefajstos;Tezeusz|Za karę orzeł wyjadał mu wątrobę.|Who in mythology is this: the one who stole fire for humans?|Prometheus;Apollo;Hephaestus;Theseus|An eagle ate his liver as punishment.
+1|Kim w mitologii jest ten, kto wleciał za blisko słońca?|Ikar;Dionizos;Tezeusz;Herakles|Wosk w skrzydłach się stopił.|Who in mythology is this: the one who flew too close to the sun?|Icarus;Dionysus;Theseus;Heracles|The wax in his wings melted.
+2|Kim w mitologii jest pogromca Minotaura?|Tezeusz;Odyn;Apollo;Syzyf|Pomogła mu nić Ariadny.|Who in mythology is this: the slayer of the Minotaur?|Theseus;Odin;Apollo;Sisyphus|Ariadne's thread helped him.
+1|Kim w mitologii jest kobieta z wężami zamiast włosów?|Meduza;Hera;Artemida;Atena|Jej wzrok zamieniał w kamień.|Who in mythology is this: the woman with snakes for hair?|Medusa;Hera;Artemis;Athena|Her gaze turned people to stone.
+1|Kim w mitologii jest ten, kto wiecznie wtacza głaz pod górę?|Syzyf;Odyn;Hefajstos;Herakles|Stąd „syzyfowa praca”.|Who in mythology is this: the one who forever rolls a boulder uphill?|Sisyphus;Odin;Hephaestus;Heracles|Hence a "Sisyphean task".
+2|Kim w mitologii jest ten, kto dźwiga sklepienie nieba?|Atlas;Anubis;Odyn;Horus|Od niego pochodzi nazwa zbioru map.|Who in mythology is this: the one who holds up the sky?|Atlas;Anubis;Odin;Horus|Books of maps are named after him.
+1|Kim w mitologii jest najwyższy bóg nordycki bez jednego oka?|Odyn;Perun;Ikar;Tezeusz|Miał dwa kruki.|Who in mythology is this: the one-eyed chief Norse god?|Odin;Perun;Icarus;Theseus|He had two ravens.
+2|Kim w mitologii jest egipski bóg z głową szakala?|Anubis;Herakles;Tezeusz;Horus|Opiekował się zmarłymi.|Who in mythology is this: the Egyptian god with a jackal's head?|Anubis;Heracles;Theseus;Horus|He looked after the dead.
+2|Kim w mitologii jest egipski bóg z głową sokoła?|Horus;Tezeusz;Atlas;Odyn|Był synem Ozyrysa i Izydy.|Who in mythology is this: the Egyptian god with a falcon's head, son of Isis?|Horus;Theseus;Atlas;Odin|He was the son of Osiris and Isis.
+2|Kim w mitologii jest słowiański bóg burzy i piorunów?|Perun;Ikar;Prometeusz;Odyn|Jego drzewem był dąb.|Who in mythology is this: the Slavic god of thunder?|Perun;Icarus;Prometheus;Odin|The oak was his tree.
+1|Czego dotyczy fobia: arachnofobia?|Pająków;Wysokości;Węży;Klaunów|Arachnofobia to silny lęk związany z tym obiektem.|What is this a fear of: arachnophobia?|Spiders;Heights;Snakes;Clowns|That is what arachnophobia means.
+2|Czego dotyczy fobia: akrofobia?|Wysokości;Ciemności;Węży;Klaunów|Akrofobia to silny lęk związany z tym obiektem.|What is this a fear of: acrophobia?|Heights;Darkness;Snakes;Clowns|That is what acrophobia means.
+2|Czego dotyczy fobia: hydrofobia?|Wody;Węży;Psów;Pająków|Hydrofobia to silny lęk związany z tym obiektem.|What is this a fear of: hydrophobia?|Water;Snakes;Dogs;Spiders|That is what hydrophobia means.
+3|Czego dotyczy fobia: kynofobia?|Psów;Latania;Wysokości;Węży|Kynofobia to silny lęk związany z tym obiektem.|What is this a fear of: cynophobia?|Dogs;Flying;Heights;Snakes|That is what cynophobia means.
+3|Czego dotyczy fobia: nyktofobia?|Ciemności;Węży;Latania;Pająków|Nyktofobia to silny lęk związany z tym obiektem.|What is this a fear of: nyctophobia?|Darkness;Snakes;Flying;Spiders|That is what nyctophobia means.
+2|Czego dotyczy fobia: aerofobia?|Latania;Wysokości;Wody;Ciemności|Aerofobia to silny lęk związany z tym obiektem.|What is this a fear of: aerophobia?|Flying;Heights;Water;Darkness|That is what aerophobia means.
+3|Czego dotyczy fobia: ofidiofobia?|Węży;Psów;Wysokości;Klaunów|Ofidiofobia to silny lęk związany z tym obiektem.|What is this a fear of: ophidiophobia?|Snakes;Dogs;Heights;Clowns|That is what ophidiophobia means.
+2|Czego dotyczy fobia: koulrofobia?|Klaunów;Węży;Psów;Ciemności|Koulrofobia to silny lęk związany z tym obiektem.|What is this a fear of: coulrophobia?|Clowns;Snakes;Dogs;Darkness|That is what coulrophobia means.
+1|Z jakiego kraju pochodzi to danie lub napój: paella?|Hiszpania;Tajlandia;Węgry;Korea|Najsłynniejsza jest z Walencji.|Which country does this food or drink come from: paella?|Spain;Thailand;Hungary;Korea|The best-known one is from Valencia.
+1|Z jakiego kraju pochodzi to danie lub napój: croissant w dzisiejszej postaci?|Francja;Indie;Grecja;Szwajcaria|Wzorem był wiedeński kipferl.|Which country does this food or drink come from: the modern croissant?|France;India;Greece;Switzerland|It was inspired by the Viennese kipferl.
+1|Z jakiego kraju pochodzi to danie lub napój: gulasz?|Węgry;Francja;Hiszpania;Korea|Nazwa pochodzi od pasterzy bydła.|Which country does this food or drink come from: goulash?|Hungary;France;Spain;Korea|It is named after cattle herders.
+1|Z jakiego kraju pochodzi to danie lub napój: kimchi?|Korea;Węgry;Meksyk;Grecja|To kiszona kapusta z chili.|Which country does this food or drink come from: kimchi?|Korea;Hungary;Mexico;Greece|It is fermented cabbage with chilli.
+1|Z jakiego kraju pochodzi to danie lub napój: tacos?|Meksyk;Grecja;Gruzja;Indie|Podaje się je w tortilli.|Which country does this food or drink come from: tacos?|Mexico;Greece;Georgia;India|They are served in a tortilla.
+1|Z jakiego kraju pochodzi to danie lub napój: curry tikka i chleb naan?|Indie;Szwajcaria;Tajlandia;Hiszpania|Naan piecze się w piecu tandoor.|Which country does this food or drink come from: tikka and naan bread?|India;Switzerland;Thailand;Spain|Naan is baked in a tandoor.
+1|Z jakiego kraju pochodzi to danie lub napój: moussaka i tzatziki?|Grecja;Węgry;Szwajcaria;Wietnam|Tzatziki robi się z jogurtu i ogórka.|Which country does this food or drink come from: moussaka and tzatziki?|Greece;Hungary;Switzerland;Vietnam|Tzatziki is made of yoghurt and cucumber.
+2|Z jakiego kraju pochodzi to danie lub napój: fondue serowe?|Szwajcaria;Meksyk;Wietnam;Korea|Macza się w nim chleb.|Which country does this food or drink come from: cheese fondue?|Switzerland;Mexico;Vietnam;Korea|Bread is dipped in it.
+2|Z jakiego kraju pochodzi to danie lub napój: chaczapuri?|Gruzja;Indie;Tajlandia;Grecja|To placek z serem.|Which country does this food or drink come from: khachapuri?|Georgia;India;Thailand;Greece|It is a cheese-filled bread.
+2|Z jakiego kraju pochodzi to danie lub napój: pad thai?|Tajlandia;Grecja;Szwajcaria;Gruzja|To smażony makaron ryżowy.|Which country does this food or drink come from: pad thai?|Thailand;Greece;Switzerland;Georgia|It is stir-fried rice noodles.
+2|Z jakiego kraju pochodzi to danie lub napój: pho?|Wietnam;Brazylia;Tajlandia;Gruzja|To zupa z makaronem ryżowym.|Which country does this food or drink come from: pho?|Vietnam;Brazil;Thailand;Georgia|It is a rice noodle soup.
+2|Z jakiego kraju pochodzi to danie lub napój: haggis?|Szkocja;Szwecja;Grecja;Peru|Robi się go z owczych podrobów.|Which country does this food or drink come from: haggis?|Scotland;Sweden;Greece;Peru|It is made of sheep's offal.
+3|Z jakiego kraju pochodzi to danie lub napój: feijoada?|Brazylia;Szkocja;Wietnam;Turcja|To gulasz z czarnej fasoli i mięsa.|Which country does this food or drink come from: feijoada?|Brazil;Scotland;Vietnam;Turkey|It is a stew of black beans and meat.
+3|Z jakiego kraju pochodzi to danie lub napój: ceviche?|Peru;Gruzja;Wietnam;Portugalia|To surowa ryba w soku z limonki.|Which country does this food or drink come from: ceviche?|Peru;Georgia;Vietnam;Portugal|It is raw fish in lime juice.
+2|Z jakiego kraju pochodzi to danie lub napój: klopsiki köttbullar?|Szwecja;Tajlandia;Wietnam;Austria|Rozsławiła je IKEA.|Which country does this food or drink come from: köttbullar meatballs?|Sweden;Thailand;Vietnam;Austria|IKEA made them famous.
+2|Z jakiego kraju pochodzi to danie lub napój: sznycel z cielęciny i tort Sachera?|Austria;Szwecja;Peru;Wietnam|Oba kojarzą się z Wiedniem.|Which country does this food or drink come from: veal schnitzel and Sachertorte?|Austria;Sweden;Peru;Vietnam|Both are linked with Vienna.
+2|Z jakiego kraju pochodzi to danie lub napój: baklawa i lokum?|Turcja;Gruzja;Portugalia;Wietnam|Lokum to znane „rachatłukum”.|Which country does this food or drink come from: baklava and lokum?|Turkey;Georgia;Portugal;Vietnam|Lokum is Turkish delight.
+2|Z jakiego kraju pochodzi to danie lub napój: porto?|Portugalia;Tajlandia;Szwecja;Gruzja|Nazwa pochodzi od miasta Porto.|Which country does this food or drink come from: port wine?|Portugal;Thailand;Sweden;Georgia|It is named after the city of Porto.
+1|Ile to jest: 7 × 8?|56;54;63;48|Wystarczy dodać osiem siódemek.|How much is 7 × 8?|=|Just add eight sevens.
+1|Ile to jest: 9 × 9?|81;72;90;99|Suma cyfr wyniku to 9.|How much is 9 × 9?|=|The digits of the answer add up to 9.
+1|Ile to jest 15% z 200?|30;15;20;35|10% to 20, a 5% to 10.|How much is 15% of 200?|=|10% is 20 and 5% is 10.
+1|Ile to jest: 144 : 12?|12;14;11;16|144 to dwanaście do kwadratu.|How much is 144 ÷ 12?|=|144 is twelve squared.
+2|Ile to jest: 2³ + 3²?|17;12;15;36|To 8 plus 9.|How much is 2³ + 3²?|=|It is 8 plus 9.
+2|Ile to jest: 25 × 25?|625;525;650;575|Kwadrat liczby z 5 na końcu kończy się na 25.|How much is 25 × 25?|=|Squares of numbers ending in 5 end in 25.
+1|Ile to jest: 1000 − 387?|613;623;713;603|613 + 387 = 1000.|How much is 1000 − 387?|=|613 + 387 = 1000.
+2|Ile wynosi pierwiastek kwadratowy z 225?|15;25;12;22|15 × 15 = 225.|What is the square root of 225?|=|15 × 15 = 225.
+2|Ile to jest: 17 × 6?|102;96;112;108|60 plus 42.|How much is 17 × 6?|=|60 plus 42.
+2|Ile to jest 3 do potęgi 4?|81;12;64;27|3 × 3 × 3 × 3.|How much is 3 to the power of 4?|=|3 × 3 × 3 × 3.
+3|Ile wynosi suma liczb od 1 do 100?|5050;5000;4950;10100|To 50 par po 101.|What is the sum of the numbers from 1 to 100?|=|It is 50 pairs of 101.
+3|Ile to jest: 11 × 11 × 11?|1331;1221;1111;1441|To 121 razy 11.|How much is 11 × 11 × 11?|=|It is 121 times 11.
+2|Ile stopni ma suma kątów w czworokącie?|360;180;270;540|W trójkącie to 180 stopni.|How many degrees do the angles of a quadrilateral add up to?|=|In a triangle it is 180 degrees.
+1|Jaką liczbę oznacza rzymskie X?|10;5;50;100|V to 5, a L to 50.|What number is the Roman numeral X?|=|V is 5 and L is 50.
+1|Jaką liczbę oznacza rzymskie C?|100;50;500;1000|Od łacińskiego „centum”.|What number is the Roman numeral C?|=|From the Latin "centum".
+2|Jaką liczbę oznacza rzymskie D?|500;50;100;1000|M to 1000.|What number is the Roman numeral D?|=|M is 1000.
+1|Jaką liczbę oznacza rzymskie XIV?|14;16;15;9|X to 10, a IV to 4.|What number is the Roman numeral XIV?|=|X is 10 and IV is 4.
+2|Jaką liczbę oznacza rzymskie XC?|90;110;40;60|To 100 minus 10.|What number is the Roman numeral XC?|=|It is 100 minus 10.
+3|Jaki rok zapisano jako MCMXCIX?|1999;1899;1989;2009|M + CM + XC + IX.|Which year is MCMXCIX?|=|M + CM + XC + IX.
+2|Jaki rok zapisano jako MMXXIV?|2024;2026;2014;2044|MM to 2000, XX to 20, a IV to 4.|Which year is MMXXIV?|=|MM is 2000, XX is 20 and IV is 4.
+1|Jak nazywa się 50. rocznica ślubu?|Złote gody;Cynowe gody;Diamentowe gody;Srebrne gody|Srebrne są po 25 latach.|What is the traditional name of a 50th wedding anniversary?|Golden;Tin;Diamond;Silver|The silver one is after 25 years.
+1|Jak nazywa się 25. rocznica ślubu?|Srebrne gody;Diamentowe gody;Złote gody;Cynowe gody|Złote są po 50 latach.|What is the traditional name of a 25th wedding anniversary?|Silver;Diamond;Golden;Tin|The golden one is after 50 years.
+2|Jak nazywa się 60. rocznica ślubu?|Diamentowe gody;Złote gody;Srebrne gody;Cynowe gody|Kamienne gody to 70 lat.|What is the traditional name of a 60th wedding anniversary?|Diamond;Golden;Silver;Tin|In Poland the 70th is "stone".
+3|Jak nazywa się 10. rocznica ślubu w Polsce?|Cynowe gody;Złote gody;Diamentowe gody;Srebrne gody|Nazwa pochodzi od trwałego, giętkiego metalu.|What is the traditional name of a 10th wedding anniversary?|Tin;Golden;Diamond;Silver|Tin stands for being flexible and lasting.
+1|Ile sekund ma minuta?|60;100;30;90|System sześćdziesiątkowy pochodzi z Babilonii.|How many seconds are in a minute?|=|Counting in sixties comes from Babylon.
+1|Ile lat ma wiek?|100;10;1000;50|1000 lat to tysiąclecie.|How many years are in a century?|=|A thousand years is a millennium.
+1|Ile sztuk to tuzin?|12;10;15;20|Mendel to 15, a kopa 60.|How many is a dozen?|=|A gross is 144.
+1|Ile sztuk to kopa?|60;50;100;15|Tyle samo co pięć tuzinów.|How many is five dozen?|=|In old Poland this number was called "kopa".
+1|Jakie kolory zmieszasz, by dostać pomarańczowy?|Czerwony i żółty;Niebieski i żółty;Czerwony i niebieski;Zielony i biały|Czerwony z niebieskim da fiolet.|Which colours make orange?|Red and yellow;Blue and yellow;Red and blue;Green and white|Red and blue make purple.
+1|Jaki jest siódmy miesiąc roku?|Lipiec;Sierpień;Czerwiec;Wrzesień|W wielu językach nosi imię Juliusza Cezara.|What is the seventh month?|July;August;June;September|It is named after Julius Caesar.
+1|Jak nazywa się ozdobne składanie papieru?|Origami;Ikebana;Bonsai;Sudoku|Symbolem jest żuraw.|What is the art of paper folding?|=|The crane is its symbol.
+1|Czym jest bonsai?|Miniaturowym drzewkiem;Rodzajem herbaty;Mieczem;Zupą|To japońska sztuka uprawy.|What is a bonsai?|A miniature tree;A kind of tea;A sword;A soup|It is a Japanese growing art.
+1|Ile kolorów ma tradycyjnie tęcza?|7;5;6;9|Siedem wymienił Newton.|How many colours does a rainbow traditionally have?|=|Newton named seven.
+1|Jaki dzień następuje po czwartku?|Piątek;Środa;Sobota;Niedziela|Nazwa pochodzi od liczby pięć.|Which day follows Thursday?|Friday;Wednesday;Saturday;Sunday|It is the fifth day of the week.
+1|Jaka figura ma wszystkie punkty w tej samej odległości od środka?|Okrąg;Kwadrat;Trójkąt;Romb|Ta odległość to promień.|Which shape has all its points equally far from the centre?|Circle;Square;Triangle;Rhombus|That distance is the radius.
+1|Ile ścian ma sześcian?|6;8;12;4|Ma też 12 krawędzi i 8 wierzchołków.|How many faces does a cube have?|=|It also has 12 edges and 8 vertices.
+1|Z jakiego zboża robi się popcorn?|Z kukurydzy;Z pszenicy;Z ryżu;Z owsa|Wybucha para uwięziona w ziarnie.|Which grain is popcorn made from?|Maize;Wheat;Rice;Oats|Steam trapped in the kernel makes it pop.
+1|Z czego robi się tofu?|Z soi;Z mleka krowiego;Z ryżu;Z ziemniaków|Powstaje ze ściętego mleka sojowego.|What is tofu made from?|Soya;Cow's milk;Rice;Potatoes|It is curdled soya milk.
+1|Z czego robi się rodzynki?|Z winogron;Ze śliwek;Z moreli;Z fig|Suszy się je na słońcu.|What are raisins made from?|Grapes;Plums;Apricots;Figs|They are dried in the sun.
+2|Jaki alfabet jest używany w Bułgarii?|Cyrylica;Łaciński;Grecki;Arabski|To pierwsze państwo z cyrylicą w UE.|Which alphabet is used in Bulgaria?|Cyrillic;Latin;Greek;Arabic|It was the first Cyrillic-using EU member.
+2|Jaka jest ostatnia litera greckiego alfabetu?|Omega;Alfa;Sigma;Delta|Pierwsza to alfa.|What is the last Greek letter?|Omega;Alpha;Sigma;Delta|The first is alpha.
+2|Jaki jest język urzędowy Brazylii?|Portugalski;Hiszpański;Angielski;Francuski|To dawna kolonia Portugalii.|What is Brazil's official language?|Portuguese;Spanish;English;French|It was a Portuguese colony.
+2|Jaki jest język urzędowy Austrii?|Niemiecki;Austriacki;Węgierski;Włoski|Języka austriackiego nie ma.|What is Austria's official language?|German;Austrian;Hungarian;Italian|There is no Austrian language.
+2|Jaki język stworzył Ludwik Zamenhof?|Esperanto;Volapük;Interlingua;Klingoński|Zamenhof pochodził z Białegostoku.|Which language did Ludwik Zamenhof create?|Esperanto;Volapük;Interlingua;Klingon|He came from Białystok.
+2|Co po łacinie znaczy „carpe diem”?|Chwytaj dzień;Poznaj siebie;Pamiętaj o śmierci;Nadzieja umiera ostatnia|To słowa Horacego.|What does "carpe diem" mean?|Seize the day;Know yourself;Remember death;Hope dies last|The words are Horace's.
+2|Co znaczy łacińskie „memento mori”?|Pamiętaj o śmierci;Chwytaj dzień;Prawda w winie;Kości zostały rzucone|To przypomnienie o przemijaniu.|What does "memento mori" mean?|Remember you must die;Seize the day;Truth in wine;The die is cast|It is a reminder that life passes.
+2|Co znaczy łacińskie „veni, vidi, vici”?|Przybyłem, zobaczyłem, zwyciężyłem;Myślę, więc jestem;Chwytaj dzień;Dziel i rządź|To słowa Juliusza Cezara.|What does "veni, vidi, vici" mean?|I came, I saw, I conquered;I think, therefore I am;Seize the day;Divide and rule|They are Julius Caesar's words.
+2|Kto powiedział „Wiem, że nic nie wiem”?|Sokrates;Platon;Arystoteles;Diogenes|Sam nie zostawił żadnych pism.|Who is credited with "I know that I know nothing"?|Socrates;Plato;Aristotle;Diogenes|He left no writings of his own.
+2|Który filozof według legendy mieszkał w beczce?|Diogenes;Sokrates;Epikur;Zenon|W dzień szukał z lampą człowieka.|Which philosopher is said to have lived in a barrel?|Diogenes;Socrates;Epicurus;Zeno|He looked for an honest man with a lamp by day.
+2|Jaki kształt ma znak „ustąp pierwszeństwa”?|Trójkąt wierzchołkiem w dół;Ośmiokąt;Koło;Kwadrat|Ośmiokąt to znak stop.|What shape is a "give way" sign?|A triangle pointing down;An octagon;A circle;A square|The octagon is the stop sign.
+2|Ile państw należy do Unii Europejskiej po brexicie?|27;28;25;30|Wielka Brytania wyszła w 2020 roku.|How many EU members were there after Brexit?|=|The UK left in 2020.
+2|W jakim mieście siedzibę ma Komisja Europejska?|W Brukseli;W Strasburgu;W Luksemburgu;W Hadze|W Strasburgu zbiera się Parlament.|In which city is the European Commission?|Brussels;Strasbourg;Luxembourg;The Hague|Parliament meets in Strasbourg.
+2|Co oznacza czerwony krzyż na białym tle?|Pomoc medyczną;Zakaz wjazdu;Aptekę;Kościół|To odwrócone barwy flagi Szwajcarii.|What does a red cross on white stand for?|Medical aid;No entry;Pharmacy;Church|It reverses the Swiss flag.
+2|Jaki kamień szlachetny jest czerwony?|Rubin;Szafir;Szmaragd;Topaz|Rubin i szafir to ten sam minerał: korund.|Which gemstone is red?|Ruby;Sapphire;Emerald;Topaz|Ruby and sapphire are the same mineral, corundum.
+2|Jaki kamień szlachetny jest zielony?|Szmaragd;Rubin;Szafir;Ametyst|To odmiana berylu.|Which gemstone is green?|Emerald;Ruby;Sapphire;Amethyst|It is a kind of beryl.
+2|Z czego powstał bursztyn?|Z żywicy drzew;Z soli;Z muszli;Z lawy|Bywają w nim zatopione owady.|What did amber form from?|Tree resin;Salt;Shells;Lava|Insects are sometimes trapped inside.
+2|Które miasto nazywa się „Wiecznym Miastem”?|Rzym;Ateny;Paryż;Jerozolima|Według legendy założono je w 753 roku p.n.e.|Which is the "Eternal City"?|Rome;Athens;Paris;Jerusalem|Legend dates it to 753 BC.
+2|Ile punktów wart jest hetman w szachach według zwykłej skali?|9;5;3;10|Wieża jest warta 5, a skoczek 3.|How many points is a chess queen usually worth?|=|A rook is worth 5 and a knight 3.
+2|Ile jest pól do gry w jednym rzędzie planszy sudoku?|9;8;10;6|W rzędzie są cyfry od 1 do 9.|How many cells are in one row of a sudoku?|=|Each row has the digits 1 to 9.
+2|Ile kostek ma pełny zestaw domina?|28;24;32;36|Od pustej do szóstek.|How many tiles are in a standard domino set?|=|They run from blank to double six.
+3|Ile zer ma liczba googol?|100;10;1000;64|Od niej pochodzi nazwa Google.|How many zeros does a googol have?|=|Google is named after it.
+3|Ile zer ma bilion w Polsce?|12;9;15;18|Polski bilion to angielskie „trillion”.|How many zeros does a Polish "bilion" have?|=|In English it is a trillion.
+3|Jaka jest jedyna parzysta liczba pierwsza?|2;4;6;0|Każda inna parzysta dzieli się przez 2.|What is the only even prime number?|=|Every other even number divides by 2.
+3|Ile wierzchołków ma dwudziestościan foremny?|12;20;30;8|Ma 20 ścian i 30 krawędzi.|How many vertices does a regular icosahedron have?|=|It has 20 faces and 30 edges.
+3|Kto w średniowieczu spopularyzował w Europie cyfry arabskie?|Fibonacci;Euklides;Pitagoras;Kartezjusz|Opisał je w „Liber Abaci” w 1202 roku.|Who popularised Arabic numerals in medieval Europe?|Fibonacci;Euclid;Pythagoras;Descartes|He described them in "Liber Abaci" in 1202.
+3|Ilu sędziów zasiada w Sądzie Najwyższym USA?|9;12;7;15|Pełnią urząd dożywotnio.|How many justices sit on the US Supreme Court?|=|They serve for life.
+3|Które państwo jako pierwsze na świecie dało kobietom prawa wyborcze?|Nowa Zelandia;Finlandia;Polska;USA|Stało się to w 1893 roku.|Which country was first to give women the vote?|New Zealand;Finland;Poland;USA|It did so in 1893.
+3|Jaki filozof napisał „Tako rzecze Zaratustra”?|Friedrich Nietzsche;Immanuel Kant;Arthur Schopenhauer;Georg Hegel|Pisał też, że „Bóg umarł”.|Which philosopher wrote "Thus Spoke Zarathustra"?|=|He also wrote that "God is dead".
+3|Który filozof sformułował imperatyw kategoryczny?|Immanuel Kant;Friedrich Nietzsche;John Locke;Platon|Całe życie spędził w Królewcu i okolicy.|Which philosopher set out the categorical imperative?|Immanuel Kant;Friedrich Nietzsche;John Locke;Plato|He spent his life in and around Königsberg.
+3|Kto napisał „Lewiatana” o umowie społecznej?|Thomas Hobbes;John Locke;Jean-Jacques Rousseau;Monteskiusz|„Człowiek człowiekowi wilkiem”.|Who wrote "Leviathan" on the social contract?|Thomas Hobbes;John Locke;Jean-Jacques Rousseau;Montesquieu|He called natural life "nasty, brutish, and short".
+1|Który kraj słynie z Oktoberfestu?|Niemcy;Austria;Czechy;Belgia|Odbywa się w Monachium.|Which country is famous for Oktoberfest?|Germany;Austria;Czechia;Belgium|It takes place in Munich.
+1|Co świętuje się 14 lutego?|Walentynki;Dzień Kobiet;Dzień Matki;Halloween|Dzień Kobiet jest 8 marca.|What is celebrated on 14 February?|Valentine's Day;Women's Day;Mother's Day;Halloween|Women's Day is on 8 March.
+1|Jakie święto państwowe w Polsce przypada 11 listopada?|Święto Niepodległości;Święto Konstytucji;Święto Pracy;Dzień Flagi|Upamiętnia rok 1918.|What does Poland celebrate on 11 November?|Independence Day;Constitution Day;Labour Day;Flag Day|It marks the year 1918.
+1|Ile metrów ma kilometr?|1000;100;10 000;500|„Kilo” znaczy tysiąc.|How many metres are in a kilometre?|1000;100;10,000;500|"Kilo" means a thousand.
+1|Jaki numer alarmowy w Polsce wzywa straż pożarną?|998;997;999;996|997 to policja, a 999 pogotowie.|Which number calls the fire brigade in Poland?|=|997 is the police and 999 the ambulance.
+2|Co oznaczają inicjały „RSVP” na zaproszeniu?|Prośbę o odpowiedź;Strój wieczorowy;Zakaz wstępu;Wstęp wolny|To skrót z francuskiego.|What does "RSVP" on an invitation mean?|Please reply;Evening dress;No entry;Free entry|It is short for a French phrase.
+2|Ile lat trwa kadencja prezydenta Polski?|5;4;6;7|Można ją pełnić najwyżej dwa razy.|How many years is the Polish president's term?|=|A person can serve at most twice.
+2|Ilu posłów liczy Sejm?|460;100;360;500|Senatorów jest 100.|How many members does the Polish Sejm have?|=|The Senate has 100.
+3|Jak nazywa się lęk przed liczbą 13?|Triskaidekafobia;Arytmofobia;Klaustrofobia;Agorafobia|W niektórych hotelach nie ma 13. piętra.|What is the fear of the number 13?|Triskaidekaphobia;Arithmophobia;Claustrophobia;Agoraphobia|Some hotels have no 13th floor.
+3|Jak nazywa się nauka o flagach?|Weksylologia;Heraldyka;Numizmatyka;Sfragistyka|Heraldyka zajmuje się herbami.|What is the study of flags?|Vexillology;Heraldry;Numismatics;Sigillography|Heraldry deals with coats of arms.
+2|Czym zajmuje się numizmatyk?|Monetami;Znaczkami;Motylami;Winem|Filatelista zbiera znaczki.|What does a numismatist study?|Coins;Stamps;Butterflies;Wine|A philatelist collects stamps.

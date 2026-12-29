@@ -1,6 +1,6 @@
 # Quizers
 
-Quiz PL/EN: 1150 pytań w 14 kategoriach (Marvel, DC i Star Wars po 200). Czysty HTML, CSS i JS, bez budowania. Logowanie, wyniki i ranking: Supabase. Hosting: Netlify.
+Quiz PL/EN: 2800 pytań w 14 kategoriach, po 200 w każdej. Czysty HTML, CSS i JS, bez budowania. Logowanie, wyniki i ranking: Supabase. Hosting: Netlify.
 
 ## Uruchomienie lokalne
 

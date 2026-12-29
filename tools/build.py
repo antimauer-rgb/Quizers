@@ -56,7 +56,7 @@ if len(sys.argv) > 1:
     pkg = Path(sys.argv[1])
     data = json.loads((pkg / "_data/simple-icons.json").read_text("utf-8"))["icons"]
     LOGOS.mkdir(exist_ok=True)
-    slug = lambda s: re.sub(r"[^a-z0-9]", "", s.lower().replace("ë", "e"))
+    slug = lambda s: re.sub(r"[^a-z0-9]", "", s.lower().replace("ë", "e").replace(".", "dot"))
     colours = {i.get("slug") or slug(i["title"]): i["hex"] for i in data}
     for line in (SRC / "brands.txt").read_text("utf-8").splitlines():
         icon = line.split("|")[1]
