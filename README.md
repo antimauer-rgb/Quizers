@@ -35,7 +35,7 @@ Safari → Udostępnij → „Do ekranu początkowego”. Aplikacja otwiera się
 
 ## Pokoje
 
-Tryby 1v1, 1v1v1, 1v1v1v1 i 2v2. Wszyscy dostają te same 10 pytań, gra rusza po zapełnieniu pokoju i kończy się najpóźniej po 4 minutach. Stan pokoju jest odpytywany co 1,5 s. Wyniki z pokoi nie liczą się do rankingu.
+Tryby 1v1, 1v1v1, 1v1v1v1 i 2v2. Wszyscy dostają te same 10 pytań, gra rusza po zapełnieniu pokoju i kończy się najpóźniej po 4 minutach. Stan pokoju jest odpytywany co 1,5 s. Skończone mecze zalogowanych graczy liczą się do rankingu i statystyk, goście w rankingu nie występują.
 
 ## Dobrze wiedzieć
 

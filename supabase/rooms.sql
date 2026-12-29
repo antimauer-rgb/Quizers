@@ -183,6 +183,7 @@ end;
 $$;
 
 -- Sends the running total, so a lost request is repaired by the next one.
+-- A signed-in player's finished match also counts in the ranking; guests have no place there.
 create or replace function public.report_progress(p_code text, p_answered int, p_correct int, p_score int, p_guest uuid default null)
 returns jsonb language plpgsql security definer set search_path = '' as $$
 begin
@@ -190,10 +191,17 @@ begin
      or p_score not between p_correct * 100 and p_correct * 150 then
     raise exception 'bad_progress';
   end if;
-  update public.room_players rp set answered = p_answered, correct = p_correct, score = p_score
-  from public.rooms r
-  where r.code = p_code and rp.code = p_code and rp.user_id = public.player_id(p_guest) and p_answered > rp.answered
-    and now() between r.starts_at and r.starts_at + interval '4 minutes';
+  with moved as (
+    update public.room_players rp set answered = p_answered, correct = p_correct, score = p_score
+    from public.rooms r
+    where r.code = p_code and rp.code = p_code and rp.user_id = public.player_id(p_guest) and p_answered > rp.answered
+      and now() between r.starts_at and r.starts_at + interval '4 minutes'
+    returning r.category, r.level
+  )
+  -- The last answer happens once per player, so a finished match enters the ranking once.
+  insert into public.game_results (user_id, category, level, score, correct, total)
+  select auth.uid(), category, level, p_score, p_correct, 10
+  from moved where p_answered = 10 and auth.uid() is not null;
   return public.room_state(p_code, p_guest);
 end;
 $$;
