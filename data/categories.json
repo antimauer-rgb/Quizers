@@ -1,0 +1,98 @@
+[
+ {
+  "id": "history",
+  "name": {
+   "pl": "Historia",
+   "en": "History"
+  },
+  "image": "history.svg"
+ },
+ {
+  "id": "geography",
+  "name": {
+   "pl": "Geografia",
+   "en": "Geography"
+  },
+  "image": "geography.svg"
+ },
+ {
+  "id": "science",
+  "name": {
+   "pl": "Nauka",
+   "en": "Science"
+  },
+  "image": "science.svg"
+ },
+ {
+  "id": "nature",
+  "name": {
+   "pl": "Przyroda",
+   "en": "Nature"
+  },
+  "image": "nature.svg"
+ },
+ {
+  "id": "technology",
+  "name": {
+   "pl": "Technologia",
+   "en": "Technology"
+  },
+  "image": "technology.svg"
+ },
+ {
+  "id": "sport",
+  "name": {
+   "pl": "Sport",
+   "en": "Sport"
+  },
+  "image": "sport.svg"
+ },
+ {
+  "id": "film",
+  "name": {
+   "pl": "Film i seriale",
+   "en": "Film & TV"
+  },
+  "image": "film.svg"
+ },
+ {
+  "id": "heroes",
+  "name": {
+   "pl": "Marvel, DC i spółka",
+   "en": "Marvel, DC & co."
+  },
+  "image": "heroes.svg"
+ },
+ {
+  "id": "brands",
+  "name": {
+   "pl": "Zgadnij logo",
+   "en": "Guess the logo"
+  },
+  "image": "brands.svg"
+ },
+ {
+  "id": "music",
+  "name": {
+   "pl": "Muzyka",
+   "en": "Music"
+  },
+  "image": "music.svg"
+ },
+ {
+  "id": "literature",
+  "name": {
+   "pl": "Literatura i sztuka",
+   "en": "Books & art"
+  },
+  "image": "literature.svg"
+ },
+ {
+  "id": "general",
+  "name": {
+   "pl": "Wiedza ogólna",
+   "en": "General knowledge"
+  },
+  "image": "general.svg"
+ }
+]

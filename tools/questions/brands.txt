@@ -1,0 +1,50 @@
+1|apple|Apple|Samsung;Huawei;Xiaomi|Jabłko jest nadgryzione, żeby nie mylić go z wiśnią.|The apple has a bite so it is not mistaken for a cherry.
+1|nike|Nike|Puma;Reebok;Fila|Znak nazywa się „swoosh”.|The mark is called the "swoosh".
+1|adidas|Adidas|Nike;Kappa;Umbro|Trzy paski to znak rozpoznawczy marki.|Three stripes are the brand's signature.
+1|spotify|Spotify|SoundCloud;Shazam;Deezer|Serwis powstał w Szwecji.|The service was founded in Sweden.
+1|youtube|YouTube|Twitch;Vimeo;TikTok|Pierwszy film wrzucono w 2005 roku.|The first video was uploaded in 2005.
+1|tiktok|TikTok|Instagram;Snapchat;Shazam|Znak przypomina nutę.|The mark looks like a musical note.
+1|instagram|Instagram|Snapchat;Pinterest;Flickr|Logo to uproszczony aparat fotograficzny.|The logo is a simplified camera.
+1|whatsapp|WhatsApp|Telegram;Messenger;Signal|To dymek rozmowy ze słuchawką.|It is a speech bubble with a phone.
+1|snapchat|Snapchat|Discord;TikTok;Tinder|Duszek symbolizuje znikające wiadomości.|The ghost stands for disappearing messages.
+1|discord|Discord|Twitch;Steam;Reddit|Znak przypomina pada do gier.|The mark resembles a game controller.
+1|android|Android|Linux;Ubuntu;Windows|Robot powstał w 2007 roku.|The robot was designed in 2007.
+1|windows|Windows|Android;Ubuntu;Chrome OS|Cztery pola tworzą okno.|Four panes make a window.
+1|mcdonalds|McDonald's|Burger King;KFC;Subway|Złote łuki tworzą literę M.|The golden arches form an M.
+1|playstation|PlayStation|Xbox;Nintendo;Sega|Pierwsza konsola ukazała się w Japonii w 1994.|The first console was released in Japan in 1994.
+1|xbox|Xbox|PlayStation;Nintendo;Steam|To konsola firmy Microsoft.|It is Microsoft's console.
+1|facebook|Facebook|Pinterest;LinkedIn;Messenger|Serwis powstał w 2004 roku.|The site was founded in 2004.
+1|audi|Audi|BMW;Toyota;Olympus|Cztery pierścienie to cztery połączone firmy.|The four rings are four merged companies.
+2|puma|Puma|Jaguar;Lacoste;Slazenger|Założył ją Rudolf Dassler, brat twórcy Adidasa.|It was founded by Rudolf Dassler, brother of Adidas's founder.
+2|twitch|Twitch|Discord;Kick;Vimeo|Służy głównie do transmisji na żywo.|It is mainly used for live streaming.
+2|reddit|Reddit|Android;Discord;Mastodon|Maskotka nazywa się Snoo.|The mascot is called Snoo.
+2|pinterest|Pinterest|PayPal;Pandora;Patreon|Litera P przypomina pinezkę.|The letter P resembles a pin.
+2|telegram|Telegram|Signal;Messenger;Skype|Znakiem jest papierowy samolot.|The mark is a paper plane.
+2|messenger|Messenger|WhatsApp;Telegram;Skype|To komunikator firmy Meta.|It is Meta's messaging app.
+2|linux|Linux|FreeBSD;Android;Ubuntu|Pingwin nazywa się Tux.|The penguin is called Tux.
+2|firefoxbrowser|Firefox|Google Chrome;Opera;Safari|Lis owija się wokół kuli.|A fox wraps around a globe.
+2|googlechrome|Google Chrome|Firefox;Microsoft Edge;Opera|Przeglądarkę wydano w 2008 roku.|The browser was released in 2008.
+2|safari|Safari|Google Chrome;Firefox;Opera|Kompas to znak przeglądarki Apple.|The compass marks Apple's browser.
+2|steam|Steam|Epic Games;Origin;GOG|Platformę prowadzi firma Valve.|The platform is run by Valve.
+2|tesla|Tesla|Toyota;Tata;Rivian|Nazwa upamiętnia Nikolę Teslę.|The name honours Nikola Tesla.
+2|volkswagen|Volkswagen|Volvo;Opel;Audi|Nazwa oznacza „samochód ludowy”.|The name means "people's car".
+2|toyota|Toyota|Mazda;Hyundai;Subaru|Elipsy układają się w literę T.|The ellipses form a letter T.
+2|mastercard|Mastercard|Visa;Maestro;PayPal|Znak to dwa zachodzące na siebie koła.|The mark is two overlapping circles.
+2|bluetooth|Bluetooth|Wi-Fi;NFC;USB|Znak łączy runy inicjałów króla Haralda.|The mark merges the runes of King Harald's initials.
+2|starbucks|Starbucks|Costa Coffee;Dunkin';Tim Hortons|W logo jest syrena.|The logo shows a siren.
+2|shell|Shell|BP;Esso;Total|Znakiem jest muszla przegrzebka.|The mark is a scallop shell.
+3|airbnb|Airbnb|Booking.com;Tripadvisor;Expedia|Symbol nazwano „Bélo”.|The symbol is called the "Bélo".
+3|github|GitHub|GitLab;Bitbucket;Docker|Maskotka to Octocat.|The mascot is the Octocat.
+3|dropbox|Dropbox|Google Drive;OneDrive;Box|Znak przedstawia otwarte pudełko.|The mark is an open box.
+3|googledrive|Google Drive|Dropbox;OneDrive;Mega|Usługa ruszyła w 2012 roku.|The service launched in 2012.
+3|python|Python|JavaScript;Ruby;PHP|W znaku są dwa węże, choć nazwa jest od Monty Pythona.|It shows two snakes, though the name comes from Monty Python.
+3|docker|Docker|Kubernetes;GitHub;Jenkins|Wieloryb niesie kontenery.|A whale carries containers.
+3|renault|Renault|Citroën;Mitsubishi;Peugeot|Romb jest znakiem marki od 1925 roku.|The diamond has been its badge since 1925.
+3|citroen|Citroën|Renault;Peugeot;Dacia|Znak nawiązuje do daszkowych kół zębatych.|The chevrons refer to herringbone gears.
+3|mitsubishi|Mitsubishi|Mazda;Suzuki;Nissan|Nazwa oznacza „trzy diamenty”.|The name means "three diamonds".
+3|hyundai|Hyundai|Honda;Kia;Haval|Pochyłe H ma symbolizować uścisk dłoni.|The slanted H is meant to suggest a handshake.
+3|chevrolet|Chevrolet|Cadillac;Ford;Dodge|Znak nazywa się „muszką” (bowtie).|The badge is called the "bowtie".
+3|underarmour|Under Armour|New Balance;Asics;Umbro|Znak łączy litery U i A.|The mark combines the letters U and A.
+3|soundcloud|SoundCloud|Spotify;Deezer;Tidal|Serwis powstał w Berlinie.|The service was developed in Berlin.
+3|shazam|Shazam|Spotify;Skype;SoundCloud|Aplikacja rozpoznaje utwory.|The app identifies songs.
+3|ubuntu|Ubuntu|Debian;Fedora;Linux Mint|Znak to krąg ludzi widziany z góry.|The mark is a circle of people seen from above.
