@@ -94,3 +94,35 @@ tr.me td { color: var(--accent); font-weight: 800; }
   nav a { padding: 8px 6px; }
   .lang { position: absolute; top: 12px; right: 16px; }
 }
+.center { text-align: center; }
+a.btn { text-align: center; text-decoration: none; }
+a.link { width: max-content; }
+.auth .btn.ghost { margin-top: 2px; }
+.stack { display: grid; gap: 10px; }
+.code { font-size: 3.4rem; font-weight: 900; letter-spacing: .14em; margin: 0; color: var(--accent); }
+.code-input { text-align: center; text-transform: uppercase; letter-spacing: .3em; font-weight: 800; }
+.rivals { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 8px; margin-top: 10px; }
+.rival { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 2px 8px; color: var(--muted); font-size: .85rem; }
+.rival > span:not(.avatar), .seats span:not(.avatar), .who span:not(.avatar) { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.rival .timer { grid-column: 1 / -1; margin-top: 2px; }
+.rival .timer i { background: #7a5cf0; transition: width .4s; }
+.rival.ally .timer i { background: var(--good); }
+.avatar { display: inline-grid; place-items: center; flex: none; width: 32px; height: 32px; border-radius: 50%; object-fit: cover; background: #7a5cf0; color: #fff; font-weight: 800; font-size: 1rem; }
+.big-avatar { width: 112px; height: 112px; font-size: 3rem; }
+.picker { display: grid; justify-items: center; gap: 10px; margin-bottom: 14px; }
+.seats { list-style: none; padding: 0; display: grid; gap: 8px; text-align: left; }
+.seats li { display: flex; align-items: center; gap: 10px; background: #150f3d; border-radius: 14px; padding: 8px 12px; min-width: 0; }
+.seats .empty { opacity: .5; }
+.seats .me, .places .me { outline: 2px solid var(--accent); }
+.row > * { min-width: 0; }
+.team1 { color: #6ec8ff; } .team2 { color: #ff9b8f; }
+.places { list-style: none; padding: 0; display: grid; gap: 10px; text-align: left; }
+.places li { display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; align-items: center; gap: 10px; background: #150f3d; border-radius: 14px; padding: 10px 14px; }
+.places .place { font-size: 1.4rem; }
+.places .sum { font-size: 1.4rem; color: var(--accent); }
+.who { display: flex; align-items: center; gap: 8px; min-width: 0; padding: 3px 0; }
+.who small { color: var(--muted); margin-left: auto; white-space: nowrap; }
+.btn:disabled { opacity: .5; cursor: default; }
+.pulse { animation: pulse 1.6s ease-in-out infinite; }
+@keyframes pulse { 50% { opacity: .45; } }
+@media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }

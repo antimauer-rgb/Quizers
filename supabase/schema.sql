@@ -22,6 +22,11 @@ create table if not exists public.game_results (
 create index if not exists game_results_user_idx on public.game_results (user_id, created_at desc);
 create index if not exists game_results_board_idx on public.game_results (category, level, user_id, score desc);
 
+-- Path of the picture in the "avatars" bucket: always inside the player's own folder.
+alter table public.profiles add column if not exists avatar text;
+alter table public.profiles drop constraint if exists own_avatar;
+alter table public.profiles add constraint own_avatar check (avatar ~ ('^' || id::text || '/[0-9]{1,16}\.jpg$'));
+
 alter table public.profiles enable row level security;
 alter table public.game_results enable row level security;
 
@@ -43,7 +48,7 @@ create policy "own results insert" on public.game_results
 
 revoke all on public.profiles, public.game_results from anon, authenticated;
 grant select on public.profiles to authenticated;
-grant update (nickname) on public.profiles to authenticated;
+grant update (nickname, avatar) on public.profiles to authenticated;
 grant select on public.game_results to authenticated;
 grant insert (category, level, score, correct, total) on public.game_results to authenticated;
 
@@ -72,8 +77,9 @@ select id, 'Player-' || left(id::text, 4) from auth.users
 on conflict (id) do nothing;
 
 -- Ranking: sum of each player's best score per category and level (no e-mails exposed).
-create or replace function public.leaderboard(p_category text default null)
-returns table (nickname text, points bigint, games bigint, is_me boolean)
+drop function if exists public.leaderboard(text);
+create function public.leaderboard(p_category text default null)
+returns table (nickname text, points bigint, games bigint, is_me boolean, avatar text)
 language sql stable security definer set search_path = '' as $$
   with best as (
     select r.user_id, r.category, r.level, max(r.score) as score, count(*) as games
@@ -81,10 +87,10 @@ language sql stable security definer set search_path = '' as $$
     where p_category is null or r.category = p_category
     group by r.user_id, r.category, r.level
   )
-  select p.nickname, sum(b.score)::bigint, sum(b.games)::bigint, p.id = (select auth.uid())
+  select p.nickname, sum(b.score)::bigint, sum(b.games)::bigint, p.id = (select auth.uid()), p.avatar
   from best b
   join public.profiles p on p.id = b.user_id
-  group by p.id, p.nickname
+  group by p.id, p.nickname, p.avatar
   order by 2 desc, 3 asc
   limit 50;
 $$;
@@ -92,3 +98,18 @@ $$;
 revoke execute on function public.handle_new_user() from public, anon, authenticated;
 revoke execute on function public.leaderboard(text) from public, anon;
 grant execute on function public.leaderboard(text) to authenticated;
+
+-- Avatars: small JPEGs, readable by link, writable only in the owner's folder.
+insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
+values ('avatars', 'avatars', true, 102400, array['image/jpeg'])
+on conflict (id) do update set public = true, file_size_limit = 102400, allowed_mime_types = array['image/jpeg'];
+
+drop policy if exists "own avatar select" on storage.objects;
+create policy "own avatar select" on storage.objects for select to authenticated
+  using (bucket_id = 'avatars' and (storage.foldername(name))[1] = (select auth.uid())::text);
+drop policy if exists "own avatar insert" on storage.objects;
+create policy "own avatar insert" on storage.objects for insert to authenticated
+  with check (bucket_id = 'avatars' and (storage.foldername(name))[1] = (select auth.uid())::text);
+drop policy if exists "own avatar delete" on storage.objects;
+create policy "own avatar delete" on storage.objects for delete to authenticated
+  using (bucket_id = 'avatars' and (storage.foldername(name))[1] = (select auth.uid())::text);

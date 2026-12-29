@@ -19,6 +19,18 @@ export function newGame(questions, category, level) {
   };
 }
 
+/** Same questions for everyone in the room; resumes where the server says I stopped. */
+export function duelGame(questions, state, me) {
+  const byId = new Map(questions.map((q) => [q.id, q]));
+  const rounds = state.questions.map((id) => ({ q: byId.get(id), order: shuffle([0, 1, 2, 3]) }));
+  if (rounds.some((r) => !r.q)) throw new Error("questions_changed");
+  const { answered, correct, score } = me;
+  return {
+    category: state.category, level: state.level, score, correct, answers: [], saved: true, rounds,
+    index: Math.min(answered, rounds.length - 1), finished: answered >= rounds.length,
+  };
+}
+
 /** choice = original answer index, or -1 when time ran out. 100 pts + up to 50 for speed. */
 export function answer(game, choice, msLeft) {
   const round = game.rounds[game.index];
@@ -27,6 +39,6 @@ export function answer(game, choice, msLeft) {
     game.correct += 1;
     game.score += 100 + Math.round(50 * Math.max(0, msLeft) / (SECONDS * 1000));
   }
-  game.answers.push({ choice, ok });
+  game.answers[game.index] = { choice, ok };
   return ok;
 }

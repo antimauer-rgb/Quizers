@@ -56,12 +56,28 @@
   "image": "film.svg"
  },
  {
-  "id": "heroes",
+  "id": "marvel",
   "name": {
-   "pl": "Marvel, DC i spółka",
-   "en": "Marvel, DC & co."
+   "pl": "Marvel",
+   "en": "Marvel"
   },
-  "image": "heroes.svg"
+  "image": "marvel.svg"
+ },
+ {
+  "id": "dc",
+  "name": {
+   "pl": "DC",
+   "en": "DC"
+  },
+  "image": "dc.svg"
+ },
+ {
+  "id": "starwars",
+  "name": {
+   "pl": "Star Wars",
+   "en": "Star Wars"
+  },
+  "image": "starwars.svg"
  },
  {
   "id": "brands",

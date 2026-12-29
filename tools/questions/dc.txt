@@ -1,0 +1,200 @@
+1|Jak naprawdę nazywa się Batman?|Bruce Wayne;Peter Parker;Barry Allen;Oliver Queen|Działa w Gotham City.|What is Batman's real name?|=|He operates in Gotham City.
+1|Z jakiej planety pochodzi Superman?|Z Kryptona;Z Marsa;Z Asgardu;Z Tatooine|Osłabia go kryptonit.|Which planet is Superman from?|Krypton;Mars;Asgard;Tatooine|Kryptonite weakens him.
+1|Kto jest największym wrogiem Batmana, znanym ze śmiechu?|Joker;Thanos;Lex Luthor;Venom|Heath Ledger dostał Oscara za tę rolę.|Which laughing villain is Batman's arch-enemy?|=|Heath Ledger won an Oscar for the role.
+1|Który bohater DC biega najszybciej?|Flash;Aquaman;Cyborg;Green Arrow|Barry Allen zyskał moc po uderzeniu pioruna.|Which DC hero is famous for running at super speed?|The Flash;Aquaman;Cyborg;Green Arrow|Barry Allen got his powers after a lightning strike.
+1|Nad czym panuje Aquaman?|Nad morzami;Nad ogniem;Nad piorunami;Nad lodem|Jest władcą Atlantydy.|Which realm does Aquaman rule?|The sea;Fire;Lightning;Ice|He is the king of Atlantis.
+1|Jak nazywa się kobieta-superbohaterka z lassem prawdy?|Wonder Woman;Catwoman;Czarna Wdowa;Supergirl|Pochodzi z wyspy Amazonek.|Which superheroine has the Lasso of Truth?|Wonder Woman;Catwoman;Black Widow;Supergirl|She comes from the island of the Amazons.
+2|Jaki jest zawód Clarka Kenta?|Dziennikarz;Lekarz;Prawnik;Fotograf ślubny|Pracuje w „Daily Planet”.|What is Clark Kent's job?|Journalist;Doctor;Lawyer;Wedding photographer|He works at the Daily Planet.
+2|Jak nazywa się kamerdyner Batmana?|Alfred;Jarvis;Lucius;Gordon|Jego nazwisko to Pennyworth.|What is Batman's butler called?|=|His surname is Pennyworth.
+2|Jak nazywa się miasto Supermana?|Metropolis;Gotham;Star City;Central City|Flash działa w Central City.|What is Superman's city called?|=|The Flash operates in Central City.
+3|W którym roku ukazał się pierwszy komiks z Supermanem (Action Comics nr 1)?|1938;1945;1929;1962|Twórcami byli Jerry Siegel i Joe Shuster.|In which year did Superman first appear (Action Comics #1)?|=|His creators were Jerry Siegel and Joe Shuster.
+3|Od jakiego tytułu pochodzi skrót DC?|Detective Comics;Daring Comics;Dark Century;Dynamic Characters|W 27. numerze zadebiutował Batman.|What does DC originally stand for?|=|Batman debuted in issue 27.
+3|Kto wyreżyserował trylogię „Mroczny Rycerz”?|Christopher Nolan;Zack Snyder;Tim Burton;Matt Reeves|Batmana zagrał w niej Christian Bale.|Who directed "The Dark Knight" trilogy?|=|Christian Bale played Batman.
+3|Kto był pierwszym Robinem?|Dick Grayson;Jason Todd;Tim Drake;Damian Wayne|Później został Nightwingiem.|Who was the first Robin?|=|He later became Nightwing.
+3|Kto napisał scenariusz komiksu „Strażnicy” (Watchmen)?|Alan Moore;Neil Gaiman;Frank Miller;Grant Morrison|Rysował Dave Gibbons.|Who wrote the comic "Watchmen"?|=|Dave Gibbons drew it.
+2|Jak naprawdę nazywa się Green Lantern (z „Srebrnej Ery”)?|Hal Jordan;Kent Nelson;Victor Fries;Oswald Cobblepot|Był pilotem oblatywaczem.|What is the real name of Green Lantern (Silver Age)?|=|He was a test pilot.
+1|Jak naprawdę nazywa się Aquaman?|Arthur Curry;Digger Harkness;Jon Osterman;Kent Nelson|Jest pół człowiekiem, pół Atlantą.|What is the real name of Aquaman?|=|He is half human, half Atlantean.
+1|Jak naprawdę nazywa się Wonder Woman?|Diana Prince;Harleen Quinzel;Helena Bertinelli;Selina Kyle|To córka królowej Amazonek.|What is the real name of Wonder Woman?|=|She is the daughter of the Amazon queen.
+2|Jak naprawdę nazywa się Cyborg?|Victor Stone;Garfield Logan;Jaime Reyes;Floyd Lawton|Zanim został maszyną, grał w futbol.|What is the real name of Cyborg?|=|He was a football player before the accident.
+1|Jak naprawdę nazywa się Green Arrow?|Oliver Queen;Victor Stone;Jonathan Crane;Walter Kovacs|Bogacz z łukiem ze Star City.|What is the real name of Green Arrow?|=|A rich archer from Star City.
+1|Jak naprawdę nazywa się Catwoman?|Selina Kyle;Kate Kane;Helena Bertinelli;Diana Prince|Najsłynniejsza włamywaczka Gotham.|What is the real name of Catwoman?|=|Gotham's most famous burglar.
+1|Jak naprawdę nazywa się Pingwin?|Oswald Cobblepot;Edward Nygma;Orm Marius;Digger Harkness|Znany z parasoli i klubu Iceberg Lounge.|What is the real name of The Penguin?|=|Known for umbrellas and the Iceberg Lounge.
+1|Jak naprawdę nazywa się Człowiek-Zagadka?|Edward Nygma;Walter Kovacs;Jaime Reyes;Floyd Lawton|Zostawia Batmanowi zagadki.|What is the real name of The Riddler?|=|He leaves riddles for Batman.
+1|Jak naprawdę nazywa się Dwie Twarze?|Harvey Dent;Orm Marius;Walter Kovacs;Adrian Veidt|O losie ofiar decyduje rzutem monetą.|What is the real name of Two-Face?|=|He decides his victims' fate by a coin toss.
+1|Jak naprawdę nazywa się Harley Quinn?|Harleen Quinzel;Kate Kane;Helena Bertinelli;Barbara Gordon|Była psychiatrą w Arkham.|What is the real name of Harley Quinn?|=|She was a psychiatrist at Arkham.
+2|Jak naprawdę nazywa się Trujący Bluszcz?|Pamela Isley;Helena Bertinelli;Kara Zor-El;Barbara Gordon|Kontroluje rośliny.|What is the real name of Poison Ivy?|=|She controls plants.
+2|Jak naprawdę nazywa się Strach na Wróble?|Jonathan Crane;Orm Marius;Jason Todd;Thomas Elliot|Używa toksyny wywołującej strach.|What is the real name of Scarecrow?|=|He uses a fear toxin.
+2|Jak naprawdę nazywa się Mr. Freeze?|Victor Fries;Jonathan Crane;Kirk Langstrom;Orm Marius|Chce ocalić chorą żonę Norę.|What is the real name of Mr. Freeze?|=|He wants to save his sick wife Nora.
+2|Jak naprawdę nazywa się Red Hood?|Jason Todd;Digger Harkness;Oswald Cobblepot;Garfield Logan|To drugi Robin, który wrócił zza grobu.|What is the real name of Red Hood?|=|The second Robin, back from the dead.
+1|Jak naprawdę nazywa się Batgirl (najbardziej znana)?|Barbara Gordon;Koriand'r;Selina Kyle;Pamela Isley|To córka komisarza Gordona.|What is the real name of Batgirl (the best known)?|=|She is Commissioner Gordon's daughter.
+1|Jak naprawdę nazywa się Supergirl?|Kara Zor-El;Barbara Gordon;Selina Kyle;Harleen Quinzel|Kuzynka Supermana.|What is the real name of Supergirl?|=|Superman's cousin.
+1|Jak naprawdę nazywa się Shazam?|Billy Batson;Jervis Tetch;Jason Todd;Slade Wilson|Zmienia się w herosa, mówiąc jedno słowo.|What is the real name of Shazam?|=|He becomes a hero by saying one word.
+2|Jak naprawdę nazywa się Black Canary?|Dinah Lance;Harleen Quinzel;Kate Kane;Pamela Isley|Jej krzyk jest bronią.|What is the real name of Black Canary?|=|Her scream is a weapon.
+3|Jak naprawdę nazywa się Hawkman?|Carter Hall;Harvey Dent;Kirk Langstrom;Wally West|W wielu wersjach odradza się od starożytności.|What is the real name of Hawkman?|=|In many versions he has been reincarnated since antiquity.
+3|Jak naprawdę nazywa się The Atom (Srebrna Era)?|Ray Palmer;Billy Batson;Eel O'Brian;Roman Sionis|Fizyk, który potrafi się zmniejszać.|What is the real name of The Atom (Silver Age)?|=|A physicist who can shrink.
+2|Jak naprawdę nazywa się Blue Beetle (z filmu z 2023)?|Jaime Reyes;Walter Kovacs;Kirk Langstrom;Christopher Smith|Moc daje mu skarabeusz obcych.|What is the real name of Blue Beetle (2023 film)?|=|An alien scarab gives him powers.
+3|Jak naprawdę nazywa się Booster Gold?|Michael Jon Carter;Thomas Elliot;Ray Palmer;Basil Karlo|Przybył z przyszłości po sławę.|What is the real name of Booster Gold?|=|He came from the future seeking fame.
+3|Jak naprawdę nazywa się Plastic Man?|Eel O'Brian;Digger Harkness;Edward Nygma;Jervis Tetch|Były złodziej o elastycznym ciele.|What is the real name of Plastic Man?|=|A former crook with a stretchy body.
+3|Jak naprawdę nazywa się Starfire?|Koriand'r;Diana Prince;Kara Zor-El;Kate Kane|Księżniczka z planety Tamaran.|What is the real name of Starfire?|=|A princess from the planet Tamaran.
+2|Jak naprawdę nazywa się Beast Boy?|Garfield Logan;Orm Marius;Arthur Curry;Waylon Jones|Zmienia się w zielone zwierzęta.|What is the real name of Beast Boy?|=|He turns into green animals.
+2|Jak naprawdę nazywa się Deathstroke?|Slade Wilson;Christopher Smith;Jon Osterman;Leonard Snart|Najemnik i wróg Młodych Tytanów.|What is the real name of Deathstroke?|=|A mercenary and enemy of the Teen Titans.
+2|Jak naprawdę nazywa się Deadshot?|Floyd Lawton;Walter Kovacs;Oswald Cobblepot;Jonathan Crane|Strzelec, który nie chybia.|What is the real name of Deadshot?|=|A marksman who never misses.
+2|Jak naprawdę nazywa się Captain Cold?|Leonard Snart;Michael Jon Carter;Harvey Dent;Edward Nygma|Lider Łotrów walczących z Flashem.|What is the real name of Captain Cold?|=|Leader of the Rogues who fight the Flash.
+2|Jak naprawdę nazywa się Reverse-Flash?|Eobard Thawne;Garfield Logan;Slade Wilson;Victor Stone|Pochodzi z XXV wieku.|What is the real name of Reverse-Flash?|=|He comes from the 25th century.
+3|Jak naprawdę nazywa się Captain Boomerang?|Digger Harkness;Carter Hall;Slade Wilson;Victor Fries|Australijczyk z Legionu Samobójców.|What is the real name of Captain Boomerang?|=|An Australian in the Suicide Squad.
+2|Jak naprawdę nazywa się Peacemaker?|Christopher Smith;Roman Sionis;Garfield Logan;Kirk Langstrom|Chce pokoju za wszelką cenę.|What is the real name of Peacemaker?|=|He wants peace at any cost.
+3|Jak naprawdę nazywa się Clayface (oryginalny)?|Basil Karlo;Jason Todd;Adrian Veidt;Walter Kovacs|Był aktorem.|What is the real name of Clayface (the original)?|=|He was an actor.
+3|Jak naprawdę nazywa się Szalony Kapelusznik?|Jervis Tetch;Wally West;Eobard Thawne;Edward Nygma|Ma obsesję na punkcie „Alicji w Krainie Czarów”.|What is the real name of Mad Hatter?|=|He is obsessed with "Alice in Wonderland".
+3|Jak naprawdę nazywa się Killer Croc?|Waylon Jones;Slade Wilson;Oliver Queen;Carter Hall|Ma chorobę skóry upodabniającą go do gada.|What is the real name of Killer Croc?|=|A skin condition makes him look like a reptile.
+3|Jak naprawdę nazywa się Man-Bat?|Kirk Langstrom;Roman Sionis;Oswald Cobblepot;Slade Wilson|Naukowiec badający nietoperze.|What is the real name of Man-Bat?|=|A scientist who studies bats.
+3|Jak naprawdę nazywa się Hush?|Thomas Elliot;Arthur Curry;Edward Nygma;Garfield Logan|Przyjaciel Bruce'a z dzieciństwa.|What is the real name of Hush?|=|Bruce's childhood friend.
+3|Jak naprawdę nazywa się Black Mask?|Roman Sionis;Edward Nygma;Michael Jon Carter;Oswald Cobblepot|Boss mafii w masce czaszki.|What is the real name of Black Mask?|=|A crime boss in a skull mask.
+3|Jak naprawdę nazywa się Batwoman?|Kate Kane;Barbara Gordon;Selina Kyle;Koriand'r|Była w akademii wojskowej.|What is the real name of Batwoman?|=|She attended a military academy.
+3|Jak naprawdę nazywa się Huntress (współczesna)?|Helena Bertinelli;Diana Prince;Kara Zor-El;Dinah Lance|Pochodzi z rodziny mafijnej.|What is the real name of Huntress (modern)?|=|She comes from a mafia family.
+3|Jak naprawdę nazywa się Cheetah (najbardziej znana)?|Barbara Minerva;Barbara Gordon;Harleen Quinzel;Diana Prince|Archeolożka i wróg Wonder Woman.|What is the real name of Cheetah (the best known)?|=|An archaeologist and Wonder Woman's enemy.
+3|Jak naprawdę nazywa się Ocean Master?|Orm Marius;Jon Osterman;Eel O'Brian;Jonathan Crane|Przyrodni brat Aquamana.|What is the real name of Ocean Master?|=|Aquaman's half-brother.
+3|Jak naprawdę nazywa się Swamp Thing?|Alec Holland;Billy Batson;Garfield Logan;Oliver Queen|Obrońca świata roślin.|What is the real name of Swamp Thing?|=|Protector of the plant world.
+3|Jak naprawdę nazywa się Doctor Fate (pierwszy)?|Kent Nelson;Carter Hall;Ray Palmer;Leonard Snart|Moc daje mu hełm Nabu.|What is the real name of Doctor Fate (the first)?|=|The Helmet of Nabu gives him power.
+2|Jak naprawdę nazywa się Kid Flash (pierwszy)?|Wally West;Leonard Snart;Jon Osterman;Jaime Reyes|Później sam został Flashem.|What is the real name of Kid Flash (the first)?|=|He later became the Flash himself.
+3|Jak naprawdę nazywa się Rorschach?|Walter Kovacs;Floyd Lawton;Roman Sionis;Wally West|Narrator części „Strażników”.|What is the real name of Rorschach?|=|He narrates parts of "Watchmen".
+3|Jak naprawdę nazywa się Doctor Manhattan?|Jon Osterman;Carter Hall;Slade Wilson;Christopher Smith|Fizyk zmieniony w niebieską istotę.|What is the real name of Doctor Manhattan?|=|A physicist turned into a blue being.
+3|Jak naprawdę nazywa się Ozymandias?|Adrian Veidt;Arthur Curry;Garfield Logan;Victor Stone|Najinteligentniejszy człowiek w „Strażnikach”.|What is the real name of Ozymandias?|=|The smartest man in "Watchmen".
+1|Kto zagrał Batmana w filmie „Batman”?|Michael Keaton;Val Kilmer;George Clooney;Michael Shannon|Premiera: 1989 rok.|Who played Batman in "Batman"?|=|Released in 1989.
+3|Kto zagrał Batmana w „Batman Forever”?|Val Kilmer;Tom Welling;Ezra Miller;Michael Shannon|Premiera: 1995 rok.|Who played Batman in "Batman Forever"?|=|Released in 1995.
+2|Kto zagrał Batmana w „Batman i Robin”?|George Clooney;Gene Hackman;John Cena;Zachary Levi|Premiera: 1997 rok.|Who played Batman in "Batman & Robin"?|=|Released in 1997.
+1|Kto zagrał Batmana w „Batman v Superman”?|Ben Affleck;Jared Leto;Ryan Reynolds;Danny DeVito|Premiera: 2016 rok.|Who played Batman in "Batman v Superman"?|=|Released in 2016.
+1|Kto zagrał Batmana w filmie Matta Reevesa „Batman”?|Robert Pattinson;Nicholas Hoult;Adam West;Paul Dano|Premiera: 2022 rok.|Who played Batman in Matt Reeves's "The Batman"?|=|Released in 2022.
+2|Kto zagrał Jokera w „Batmanie” Tima Burtona?|Jack Nicholson;Michael Shannon;Cillian Murphy;Ray Fisher|Premiera: 1989 rok.|Who played the Joker in Tim Burton's "Batman"?|=|Released in 1989.
+1|Kto zagrał Arthura Flecka w „Jokerze”?|Joaquin Phoenix;Will Smith;Michael Caine;Ezra Miller|Premiera: 2019 rok.|Who played Arthur Fleck in "Joker"?|=|Released in 2019.
+2|Kto zagrał Jokera w „Legionie samobójców”?|Jared Leto;Jackie Earle Haley;Henry Cavill;Paul Dano|Premiera: 2016 rok.|Who played the Joker in "Suicide Squad"?|=|Released in 2016.
+1|Kto zagrał Supermana w klasycznym filmie Richarda Donnera?|Christopher Reeve;Gary Oldman;Ben Affleck;Henry Cavill|Premiera: 1978 rok.|Who played Superman in Richard Donner's classic film?|=|Released in 1978.
+1|Kto zagrał Supermana w „Człowieku ze stali”?|Henry Cavill;Michael Keaton;Robert Pattinson;Jackie Earle Haley|Premiera: 2013 rok.|Who played Superman in "Man of Steel"?|=|Released in 2013.
+2|Kto zagrał Supermana w filmie Jamesa Gunna?|David Corenswet;Idris Elba;Danny DeVito;Brandon Routh|Premiera: 2025 rok.|Who played Superman in James Gunn's film?|=|Released in 2025.
+3|Kto zagrał Supermana w „Superman: Powrót”?|Brandon Routh;Ben Affleck;Jack Nicholson;Jim Carrey|Premiera: 2006 rok.|Who played Superman in "Superman Returns"?|=|Released in 2006.
+1|Kto zagrał Wonder Woman w filmie Patty Jenkins?|Gal Gadot;Amber Heard;Melissa Benoist;Zoë Kravitz|Premiera: 2017 rok.|Who played Wonder Woman in Patty Jenkins's film?|=|Released in 2017.
+1|Kto zagrał Aquamana w filmie Jamesa Wana?|Jason Momoa;Chris Pine;John Cena;Aaron Eckhart|Premiera: 2018 rok.|Who played Aquaman in James Wan's film?|=|Released in 2018.
+2|Kto zagrał Flasha w „Lidze Sprawiedliwości”?|Ezra Miller;George Clooney;Dwayne Johnson;Brandon Routh|Premiera: 2017 rok.|Who played the Flash in "Justice League"?|=|Released in 2017.
+3|Kto zagrał Cyborga w „Lidze Sprawiedliwości”?|Ray Fisher;David Corenswet;Tom Hardy;Zachary Levi|Premiera: 2017 rok.|Who played Cyborg in "Justice League"?|=|Released in 2017.
+1|Kto zagrał Harley Quinn w „Legionie samobójców”?|Margot Robbie;Gal Gadot;Zoë Kravitz;Halle Berry|Premiera: 2016 rok.|Who played Harley Quinn in "Suicide Squad"?|=|Released in 2016.
+1|Kto zagrał Deadshota w „Legionie samobójców”?|Will Smith;Michael Caine;Tom Welling;Liam Neeson|Premiera: 2016 rok.|Who played Deadshot in "Suicide Squad"?|=|Released in 2016.
+2|Kto zagrał Amandę Waller w „Legionie samobójców”?|Viola Davis;Michelle Pfeiffer;Gal Gadot;Zoë Kravitz|Premiera: 2016 rok.|Who played Amanda Waller in "Suicide Squad"?|=|Released in 2016.
+1|Kto zagrał Peacemakera w „The Suicide Squad”?|John Cena;Ezra Miller;Gary Oldman;Brandon Routh|Premiera: 2021 rok.|Who played Peacemaker in "The Suicide Squad"?|=|Released in 2021.
+2|Kto zagrał Bloodsporta w „The Suicide Squad”?|Idris Elba;Michael Keaton;Michael Caine;Jim Carrey|Premiera: 2021 rok.|Who played Bloodsport in "The Suicide Squad"?|=|Released in 2021.
+1|Kto zagrał Bane'a w „Mroczny Rycerz powstaje”?|Tom Hardy;Jack Nicholson;Gene Hackman;Idris Elba|Premiera: 2012 rok.|Who played Bane in "The Dark Knight Rises"?|=|Released in 2012.
+2|Kto zagrał Selinę Kyle w „Mroczny Rycerz powstaje”?|Anne Hathaway;Amber Heard;Melissa Benoist;Michelle Pfeiffer|Premiera: 2012 rok.|Who played Selina Kyle in "The Dark Knight Rises"?|=|Released in 2012.
+2|Kto zagrał Harveya Denta w „Mrocznym Rycerzu”?|Aaron Eckhart;Will Smith;Michael Shannon;Michael Keaton|Premiera: 2008 rok.|Who played Harvey Dent in "The Dark Knight"?|=|Released in 2008.
+2|Kto zagrał Stracha na Wróble w „Batman: Początek”?|Cillian Murphy;Jack Nicholson;John Cena;Henry Cavill|Premiera: 2005 rok.|Who played Scarecrow in "Batman Begins"?|=|Released in 2005.
+2|Kto zagrał Ra's al Ghula w „Batman: Początek”?|Liam Neeson;Paul Dano;Grant Gustin;George Clooney|Premiera: 2005 rok.|Who played Ra's al Ghul in "Batman Begins"?|=|Released in 2005.
+2|Kto zagrał Alfreda w trylogii Nolana?|Michael Caine;Paul Dano;Val Kilmer;Aaron Eckhart|Premiera: 2005 rok.|Who played Alfred in Nolan's trilogy?|=|The trilogy began in 2005.
+2|Kto zagrał Gordona w trylogii Nolana?|Gary Oldman;Aaron Eckhart;Jackie Earle Haley;Ray Fisher|Premiera: 2005 rok.|Who played Gordon in Nolan's trilogy?|=|The trilogy began in 2005.
+2|Kto zagrał Luciusa Foxa w trylogii Nolana?|Morgan Freeman;Jack Nicholson;Grant Gustin;Arnold Schwarzenegger|Premiera: 2005 rok.|Who played Lucius Fox in Nolan's trilogy?|=|The trilogy began in 2005.
+2|Kto zagrał Człowieka-Zagadkę w „Batman Forever”?|Jim Carrey;Henry Cavill;Chris Pine;Morgan Freeman|Premiera: 1995 rok.|Who played the Riddler in "Batman Forever"?|=|Released in 1995.
+3|Kto zagrał Człowieka-Zagadkę w „Batmanie” Matta Reevesa?|Paul Dano;Cillian Murphy;Nicholas Hoult;Henry Cavill|Premiera: 2022 rok.|Who played the Riddler in Matt Reeves's "The Batman"?|=|Released in 2022.
+2|Kto zagrał Pingwina w „Batmanie” Matta Reevesa?|Colin Farrell;Tom Hardy;Keanu Reeves;Ryan Reynolds|Premiera: 2022 rok.|Who played the Penguin in Matt Reeves's "The Batman"?|=|Released in 2022.
+2|Kto zagrał Pingwina w „Powrocie Batmana”?|Danny DeVito;Henry Cavill;George Clooney;Michael Shannon|Premiera: 1992 rok.|Who played the Penguin in "Batman Returns"?|=|Released in 1992.
+2|Kto zagrał Catwoman w „Powrocie Batmana”?|Michelle Pfeiffer;Melissa Benoist;Amy Adams;Amber Heard|Premiera: 1992 rok.|Who played Catwoman in "Batman Returns"?|=|Released in 1992.
+2|Kto zagrał Catwoman w „Batmanie” Matta Reevesa?|Zoë Kravitz;Viola Davis;Amber Heard;Melissa Benoist|Premiera: 2022 rok.|Who played Catwoman in Matt Reeves's "The Batman"?|=|Released in 2022.
+2|Kto zagrał tytułową rolę w „Catwoman”?|Halle Berry;Uma Thurman;Gal Gadot;Lady Gaga|Premiera: 2004 rok.|Who played the title role in "Catwoman"?|=|Released in 2004.
+2|Kto zagrał dorosłego herosa w „Shazam!”?|Zachary Levi;Ryan Reynolds;Ray Fisher;Jack Nicholson|Premiera: 2019 rok.|Who played the adult hero in "Shazam!"?|=|Released in 2019.
+1|Kto zagrał tytułową rolę w „Black Adam”?|Dwayne Johnson;Val Kilmer;George Clooney;Christopher Reeve|Premiera: 2022 rok.|Who played the title role in "Black Adam"?|=|Released in 2022.
+3|Kto zagrał Lexa Luthora w klasycznym „Supermanie”?|Gene Hackman;Jackie Earle Haley;Gary Oldman;Joaquin Phoenix|Premiera: 1978 rok.|Who played Lex Luthor in the classic "Superman"?|=|Released in 1978.
+3|Kto zagrał Lexa Luthora w „Supermanie” Jamesa Gunna?|Nicholas Hoult;Morgan Freeman;Danny DeVito;Tom Welling|Premiera: 2025 rok.|Who played Lex Luthor in James Gunn's "Superman"?|=|Released in 2025.
+2|Kto zagrał Lois Lane w „Człowieku ze stali”?|Amy Adams;Gal Gadot;Melissa Benoist;Lady Gaga|Premiera: 2013 rok.|Who played Lois Lane in "Man of Steel"?|=|Released in 2013.
+3|Kto zagrał Lois Lane w „Supermanie” Jamesa Gunna?|Rachel Brosnahan;Melissa Benoist;Amber Heard;Anne Hathaway|Premiera: 2025 rok.|Who played Lois Lane in James Gunn's "Superman"?|=|Released in 2025.
+3|Kto zagrał generała Zoda w „Człowieku ze stali”?|Michael Shannon;Gene Hackman;John Cena;Michael Keaton|Premiera: 2013 rok.|Who played General Zod in "Man of Steel"?|=|Released in 2013.
+2|Kto zagrał Merę w „Aquamanie”?|Amber Heard;Amy Adams;Margot Robbie;Rachel Brosnahan|Premiera: 2018 rok.|Who played Mera in "Aquaman"?|=|Released in 2018.
+1|Kto zagrał Mr. Freeze'a w „Batman i Robin”?|Arnold Schwarzenegger;Adam West;Jack Nicholson;Michael Shannon|Premiera: 1997 rok.|Who played Mr. Freeze in "Batman & Robin"?|=|Released in 1997.
+2|Kto zagrał Trujący Bluszcz w „Batman i Robin”?|Uma Thurman;Margot Robbie;Amy Adams;Michelle Pfeiffer|Premiera: 1997 rok.|Who played Poison Ivy in "Batman & Robin"?|=|Released in 1997.
+2|Kto zagrał Batmana w serialu telewizyjnym z lat 60.?|Adam West;Robert Pattinson;John Cena;Will Smith|Premiera: 1966 rok.|Who played Batman in the 1960s TV series?|=|Released in 1966.
+2|Kto zagrał Clarka Kenta w „Tajemnicach Smallville”?|Tom Welling;Ezra Miller;Ray Fisher;Ryan Reynolds|Premiera: 2001 rok.|Who played Clark Kent in "Smallville"?|=|Released in 2001.
+2|Kto zagrał Olivera Queena w serialu „Arrow”?|Stephen Amell;Zachary Levi;Gene Hackman;Morgan Freeman|Premiera: 2012 rok.|Who played Oliver Queen in the series "Arrow"?|=|Released in 2012.
+2|Kto zagrał Flasha w serialu stacji The CW?|Grant Gustin;Robert Pattinson;Dwayne Johnson;Tom Hardy|Premiera: 2014 rok.|Who played the Flash in The CW series?|=|Released in 2014.
+3|Kto zagrał Supergirl w serialu „Supergirl”?|Melissa Benoist;Gal Gadot;Amber Heard;Anne Hathaway|Premiera: 2015 rok.|Who played Supergirl in the series "Supergirl"?|=|Released in 2015.
+1|Kto zagrał Harley Quinn w „Joker: Folie à deux”?|Lady Gaga;Margot Robbie;Amber Heard;Viola Davis|Premiera: 2024 rok.|Who played Harley Quinn in "Joker: Folie à Deux"?|=|Released in 2024.
+2|Kto zagrał Steve'a Trevora w „Wonder Woman”?|Chris Pine;Liam Neeson;John Cena;Ryan Reynolds|Premiera: 2017 rok.|Who played Steve Trevor in "Wonder Woman"?|=|Released in 2017.
+2|Kto zagrał Johna Constantine'a w filmie „Constantine”?|Keanu Reeves;Aaron Eckhart;Chris Pine;Tom Welling|Premiera: 2005 rok.|Who played John Constantine in "Constantine"?|=|Released in 2005.
+3|Kto zagrał Rorschacha w „Watchmen”?|Jackie Earle Haley;Christopher Reeve;Michael Keaton;Dwayne Johnson|Premiera: 2009 rok.|Who played Rorschach in "Watchmen"?|=|Released in 2009.
+1|Kto zagrał Hala Jordana w „Green Lantern”?|Ryan Reynolds;Ben Affleck;Gene Hackman;Idris Elba|Premiera: 2011 rok.|Who played Hal Jordan in "Green Lantern"?|=|Released in 2011.
+1|W którym roku miał premierę film „Mroczny Rycerz”?|2008;2005;2010;2012|Film wszedł do kin w 2008 roku.|In which year was "The Dark Knight" released?|=|It reached cinemas in 2008.
+2|W którym roku miał premierę film „Batman: Początek”?|2005;2009;2003;2007|Film wszedł do kin w 2005 roku.|In which year was "Batman Begins" released?|=|It reached cinemas in 2005.
+2|W którym roku miał premierę film „Mroczny Rycerz powstaje”?|2012;2013;2011;2015|Film wszedł do kin w 2012 roku.|In which year was "The Dark Knight Rises" released?|=|It reached cinemas in 2012.
+3|W którym roku miał premierę film „Człowiek ze stali”?|2013;2017;2016;2009|Film wszedł do kin w 2013 roku.|In which year was "Man of Steel" released?|=|It reached cinemas in 2013.
+3|W którym roku miał premierę film „Batman v Superman: Świt sprawiedliwości”?|2016;2015;2014;2012|Film wszedł do kin w 2016 roku.|In which year was "Batman v Superman: Dawn of Justice" released?|=|It reached cinemas in 2016.
+3|W którym roku miał premierę film „Wonder Woman”?|2017;2021;2013;2015|Film wszedł do kin w 2017 roku.|In which year was "Wonder Woman" released?|=|It reached cinemas in 2017.
+3|W którym roku miał premierę film „Aquaman”?|2018;2022;2014;2019|Film wszedł do kin w 2018 roku.|In which year was "Aquaman" released?|=|It reached cinemas in 2018.
+3|W którym roku miał premierę film „Shazam!”?|2019;2023;2017;2018|Film wszedł do kin w 2019 roku.|In which year was "Shazam!" released?|=|It reached cinemas in 2019.
+1|W którym roku miał premierę film „Joker”?|2019;2018;2016;2015|Film wszedł do kin w 2019 roku.|In which year was "Joker" released?|=|It reached cinemas in 2019.
+3|W którym roku miał premierę film „Black Adam”?|2022;2019;2026;2024|Film wszedł do kin w 2022 roku.|In which year was "Black Adam" released?|=|It reached cinemas in 2022.
+3|W którym roku miał premierę film „Flash”?|2023;2024;2021;2025|Film wszedł do kin w 2023 roku.|In which year was "The Flash" released?|=|It reached cinemas in 2023.
+2|W którym roku miał premierę film „Batman Tima Burtona”?|1989;1987;1990;1991|Film wszedł do kin w 1989 roku.|In which year was "Tim Burton's Batman" released?|=|It reached cinemas in 1989.
+2|W którym roku miał premierę film „Superman z Christopherem Reeve'em”?|1978;1979;1974;1980|Film wszedł do kin w 1978 roku.|In which year was "Superman with Christopher Reeve" released?|=|It reached cinemas in 1978.
+3|W którym roku miał premierę film „Watchmen”?|2009;2011;2006;2008|Film wszedł do kin w 2009 roku.|In which year was "Watchmen" released?|=|It reached cinemas in 2009.
+1|Kto wyreżyserował film „Batman (1989)”?|Tim Burton;David Ayer;Richard Donner;Zack Snyder|Reżyseria: Tim Burton.|Who directed "Batman (1989)"?|=|Directed by Tim Burton.
+2|Kto wyreżyserował film „Człowiek ze stali”?|Zack Snyder;James Wan;Tim Burton;David Ayer|Reżyseria: Zack Snyder.|Who directed "Man of Steel"?|=|Directed by Zack Snyder.
+2|Kto wyreżyserował film „Wonder Woman (2017)”?|Patty Jenkins;Andy Muschietti;David Ayer;Richard Donner|Reżyseria: Patty Jenkins.|Who directed "Wonder Woman (2017)"?|=|Directed by Patty Jenkins.
+3|Kto wyreżyserował film „Aquaman (2018)”?|James Wan;Matt Reeves;Patty Jenkins;Richard Donner|Reżyseria: James Wan.|Who directed "Aquaman (2018)"?|=|Directed by James Wan.
+2|Kto wyreżyserował film „Joker (2019)”?|Todd Phillips;James Gunn;Richard Donner;Andy Muschietti|Reżyseria: Todd Phillips.|Who directed "Joker (2019)"?|=|Directed by Todd Phillips.
+2|Kto wyreżyserował film „Batman (2022)”?|Matt Reeves;Zack Snyder;James Gunn;Tim Burton|Reżyseria: Matt Reeves.|Who directed "The Batman (2022)"?|=|Directed by Matt Reeves.
+2|Kto wyreżyserował film „The Suicide Squad (2021)”?|James Gunn;Matt Reeves;Andy Muschietti;Richard Donner|Reżyseria: James Gunn.|Who directed "The Suicide Squad (2021)"?|=|Directed by James Gunn.
+3|Kto wyreżyserował film „Superman (1978)”?|Richard Donner;Zack Snyder;James Wan;Tim Burton|Reżyseria: Richard Donner.|Who directed "Superman (1978)"?|=|Directed by Richard Donner.
+3|Kto wyreżyserował film „Suicide Squad (Legion samobójców, 2016)”?|David Ayer;Todd Phillips;Andy Muschietti;Matt Reeves|Reżyseria: David Ayer.|Who directed "Suicide Squad (2016)"?|=|Directed by David Ayer.
+3|Kto wyreżyserował film „Batman i Robin (1997)”?|Joel Schumacher;Zack Snyder;James Gunn;David F. Sandberg|Reżyseria: Joel Schumacher.|Who directed "Batman & Robin (1997)"?|=|Directed by Joel Schumacher.
+3|Kto wyreżyserował film „Shazam! (2019)”?|David F. Sandberg;Joel Schumacher;Zack Snyder;Matt Reeves|Reżyseria: David F. Sandberg.|Who directed "Shazam! (2019)"?|=|Directed by David F. Sandberg.
+3|Kto wyreżyserował film „Flash (2023)”?|Andy Muschietti;James Gunn;Todd Phillips;Tim Burton|Reżyseria: Andy Muschietti.|Who directed "The Flash (2023)"?|=|Directed by Andy Muschietti.
+1|Jakiego koloru jest peleryna Supermana?|Czerwona;Niebieska;Żółta;Czarna|Strój jest niebieski, a na piersi widnieje litera S.|What colour is Superman's cape?|Red;Blue;Yellow;Black|The suit is blue with an S on the chest.
+1|W jakim mieście działa Batman?|Gotham City;Metropolis;Star City;Central City|To także miasto Jokera i Pingwina.|In which city does Batman operate?|=|The Joker and the Penguin live there too.
+1|Co osłabia Supermana?|Kryptonit;Srebro;Czosnek;Ołów|To odłamki jego planety.|What weakens Superman?|Kryptonite;Silver;Garlic;Lead|It is fragments of his home planet.
+1|Jak nazywa się samochód Batmana?|Batmobil;Batplane;Batpod;Batcopter|Trzyma go w Jaskini Nietoperza.|What is Batman's car called?|Batmobile;Batplane;Batpod;Batcopter|He keeps it in the Batcave.
+1|Jakie zwierzę jest symbolem Batmana?|Nietoperz;Kruk;Sowa;Wilk|Bruce bał się nietoperzy jako dziecko.|Which animal is Batman's symbol?|Bat;Raven;Owl;Wolf|Bruce feared bats as a child.
+1|Jak nazywa się ukochana Clarka Kenta, dziennikarka?|Lois Lane;Lana Lang;Selina Kyle;Vicki Vale|Pracują razem w Daily Planet.|Which journalist does Clark Kent love?|=|They work together at the Daily Planet.
+1|Kto jest łysym geniuszem i wrogiem Supermana?|Lex Luthor;Bane;Joker;Brainiac|Kieruje firmą LexCorp.|Which bald genius is Superman's enemy?|=|He runs LexCorp.
+1|Jak nazywa się szpital psychiatryczny w Gotham?|Arkham;Blackgate;Belle Reve;Ravencroft|Blackgate to więzienie.|What is Gotham's psychiatric hospital called?|=|Blackgate is a prison.
+1|Skąd Zielona Latarnia czerpie moc?|Z pierścienia;Z młota;Z peleryny;Z hełmu|Pierścień tworzy przedmioty siłą woli.|What gives Green Lantern his power?|A ring;A hammer;A cape;A helmet|The ring creates objects by willpower.
+1|Jaki sygnał wzywa Batmana?|Znak na niebie;Syrena;Telefon do Alfreda;Flara|Reflektor stoi na dachu komisariatu.|How do the police call Batman?|A light in the sky;A siren;A call to Alfred;A flare|The searchlight is on the police roof.
+1|Co stało się z rodzicami Bruce'a Wayne'a?|Zostali zamordowani;Zaginęli w kosmosie;Zdradzili Gotham;Zginęli w katastrofie lotniczej|Zabójcą był Joe Chill, a chłopiec to widział.|What happened to Bruce Wayne's parents?|They were murdered;They were lost in space;They betrayed Gotham;They died in a plane crash|The killer was Joe Chill, and the boy saw it.
+1|Jaki kolor ma strój Flasha?|Czerwony;Zielony;Niebieski;Fioletowy|Na piersi ma żółtą błyskawicę.|What colour is the Flash's suit?|Red;Green;Blue;Purple|It has a yellow lightning bolt.
+1|Jak nazywa się drużyna Supermana, Batmana i Wonder Woman?|Liga Sprawiedliwości;Avengers;Legion Samobójców;Młodzi Tytani|Zadebiutowała w 1960 roku.|What is the team of Superman, Batman and Wonder Woman?|Justice League;Avengers;Suicide Squad;Teen Titans|It debuted in 1960.
+1|Kto wychował Supermana na Ziemi?|Jonathan i Martha Kentowie;Thomas i Martha Wayne'owie;Jor-El i Lara;Alfred Pennyworth|Mieszkali na farmie w Smallville.|Who raised Superman on Earth?|Jonathan and Martha Kent;Thomas and Martha Wayne;Jor-El and Lara;Alfred Pennyworth|They lived on a farm in Smallville.
+2|Jakie jest kryptońskie imię Supermana?|Kal-El;Jor-El;Zor-El;Kon-El|Jor-El to jego ojciec.|What is Superman's Kryptonian name?|=|Jor-El is his father.
+2|Jak nazywa się pies Supermana?|Krypto;Ace;Cosmo;Lockjaw|Ace to pies Batmana.|What is Superman's dog called?|=|Ace is Batman's dog.
+2|Skąd pochodzi Wonder Woman?|Themyscira;Atlantyda;Krypton;Gotham|To ukryta wyspa Amazonek.|Where is Wonder Woman from?|Themyscira;Atlantis;Krypton;Gotham|It is the hidden island of the Amazons.
+2|Kto kieruje Legionem Samobójców jako urzędniczka rządowa?|Amanda Waller;Harley Quinn;Lois Lane;Talia al Ghul|Program nosi nazwę Task Force X.|Which government official runs the Suicide Squad?|=|The programme is called Task Force X.
+2|Kto jest synem Bruce'a Wayne'a i Talii al Ghul?|Damian Wayne;Tim Drake;Jason Todd;Terry McGinnis|Został kolejnym Robinem.|Who is the son of Bruce Wayne and Talia al Ghul?|=|He became another Robin.
+2|Kto złamał Batmanowi kręgosłup w komiksie „Knightfall”?|Bane;Joker;Killer Croc;Deathstroke|Siłę daje mu substancja venom.|Who broke Batman's back in "Knightfall"?|=|The drug venom gives him his strength.
+2|Kto zabił Supermana w komiksie z 1992 roku?|Doomsday;Lex Luthor;Darkseid;Brainiac|Superman oczywiście wrócił.|Who killed Superman in the 1992 comic?|=|Superman came back, of course.
+2|Kto rządzi planetą Apokolips?|Darkseid;Brainiac;Mongul;Sinestro|Szuka Równania Antyżycia.|Who rules the planet Apokolips?|=|He seeks the Anti-Life Equation.
+2|Czym jest Lazarus Pit?|Przywracającą życie sadzawką;Więzieniem;Statkiem kosmicznym;Kopalnią kryptonitu|Korzysta z niej Ra's al Ghul.|What is a Lazarus Pit?|A pool that restores life;A prison;A spaceship;A kryptonite mine|Ra's al Ghul uses it.
+2|Jak nazywa się nadprzyrodzone źródło szybkości Flasha?|Speed Force;Lifestream;Phantom Zone;Bleed|Korzystają z niego wszyscy speedsterzy.|What is the source of the Flash's speed called?|=|All speedsters draw on it.
+2|Gdzie Kryptonianie zsyłali przestępców?|Strefa Fantomowa;Arkham;Wyspa Świętych;Oa|Trafił tam generał Zod.|Where did Kryptonians send criminals?|Phantom Zone;Arkham;Santa Prisca;Oa|General Zod was sent there.
+2|Jaki kolor symbolizuje strach w świecie Zielonych Latarni?|Żółty;Czerwony;Zielony;Niebieski|Czerwony to gniew, zielony to wola.|Which colour stands for fear in the Green Lantern universe?|Yellow;Red;Green;Blue|Red is rage and green is will.
+2|Kto był przyjacielem Hala Jordana, a stał się jego największym wrogiem?|Sinestro;Kilowog;Guy Gardner;Parallax|Założył korpus żółtych pierścieni.|Which former friend is Hal Jordan's greatest enemy?|=|He founded the yellow ring corps.
+2|Jakie słowo wypowiada Billy Batson, by się zmienić?|Shazam;Abrakadabra;Kimota;Krypton|To pierwsze litery imion mitycznych postaci.|Which word does Billy Batson say to transform?|Shazam;Abracadabra;Kimota;Krypton|It is formed from the initials of mythical figures.
+2|Jak nazywa się arktyczna kryjówka Supermana?|Forteca Samotności;Strażnica;Hala Sprawiedliwości;Jaskinia|Pełno tam kryptońskich kryształów.|What is Superman's Arctic hideout called?|Fortress of Solitude;Watchtower;Hall of Justice;The Cave|It is full of Kryptonian crystals.
+3|W którym numerze Detective Comics zadebiutował Batman?|27;1;38;100|Było to w 1939 roku.|In which issue of Detective Comics did Batman debut?|=|That was in 1939.
+3|Kto razem z Bobem Kane'em stworzył Batmana?|Bill Finger;Jerry Siegel;Gardner Fox;Jack Kirby|Długo pomijano jego udział.|Who created Batman with Bob Kane?|=|His part went uncredited for decades.
+3|Kto stworzył Wonder Woman?|William Moulton Marston;Bob Kane;Joe Shuster;Marv Wolfman|Był psychologiem i zadebiutowała w 1941 roku.|Who created Wonder Woman?|=|He was a psychologist, and she debuted in 1941.
+3|Kto napisał i narysował „Powrót Mrocznego Rycerza” z 1986?|Frank Miller;Alan Moore;Grant Morrison;Jim Lee|To jeden z najważniejszych komiksów o Batmanie.|Who created the 1986 comic "The Dark Knight Returns"?|=|It is one of the key Batman comics.
+3|Kto napisał „Zabójczy żart” (The Killing Joke)?|Alan Moore;Neil Gaiman;Jeph Loeb;Scott Snyder|Rysował Brian Bolland.|Who wrote "The Killing Joke"?|=|Brian Bolland drew it.
+3|Kto jest twórcą serii „Sandman” z 1989 roku?|Neil Gaiman;Alan Moore;Frank Miller;Garth Ennis|Bohaterem jest Sen, jeden z Nieskończonych.|Who wrote the 1989 series "The Sandman"?|=|Its hero is Dream of the Endless.
+3|W jakiej animacji po raz pierwszy pojawiła się Harley Quinn?|Batman: The Animated Series;Justice League;Teen Titans;Super Friends|Dopiero potem trafiła do komiksów.|In which cartoon did Harley Quinn first appear?|=|She reached the comics later.
+3|Kto użyczał głosu Jokerowi w „Batman: The Animated Series”?|Mark Hamill;Kevin Conroy;Troy Baker;John DiMaggio|Batmana grał głosem Kevin Conroy.|Who voiced the Joker in "Batman: The Animated Series"?|=|Kevin Conroy voiced Batman.
+3|Na jakiej planecie mają siedzibę Strażnicy Wszechświata?|Oa;Rann;Thanagar;Korugar|To centrum Korpusu Zielonych Latarni.|On which planet are the Guardians of the Universe based?|=|It is the centre of the Green Lantern Corps.
+3|Skąd pochodzi Martian Manhunter?|Mars;Saturn;Wenus;Pluton|Naprawdę nazywa się J'onn J'onzz.|Where does Martian Manhunter come from?|Mars;Saturn;Venus;Pluto|His real name is J'onn J'onzz.
+3|Jaki komiks z lat 1985–1986 połączył światy DC w jeden?|Crisis on Infinite Earths;Flashpoint;Infinite Crisis;Final Crisis|Zginęli w nim Supergirl i Barry Allen.|Which 1985–86 comic merged the DC worlds?|=|Supergirl and Barry Allen died in it.
+3|Kto jest Batmanem w „Batman Beyond”?|Terry McGinnis;Dick Grayson;Tim Drake;Jean-Paul Valley|Stary Bruce Wayne jest jego mentorem.|Who is Batman in "Batman Beyond"?|=|An elderly Bruce Wayne is his mentor.
+3|Kim jest Starro?|Rozgwiazdą z kosmosu;Robotem z Marsa;Psem z Kryptona;Gorylem z Ziemi|To pierwszy przeciwnik Ligi Sprawiedliwości.|What is Starro?|An alien starfish;A Martian robot;A Kryptonian dog;An Earth gorilla|It was the Justice League's first opponent.
+1|Jaka litera widnieje na piersi Supermana?|S;K;B;X|W wielu wersjach to herb rodu El.|Which letter is on Superman's chest?|=|In many versions it is the crest of the House of El.
+1|Gdzie pracuje Clark Kent?|Daily Planet;Daily Bugle;Gotham Gazette;LexCorp|Daily Bugle to gazeta ze świata Spider-Mana.|Where does Clark Kent work?|=|The Daily Bugle is from Spider-Man's world.
+1|Kto jest komisarzem policji w Gotham i sojusznikiem Batmana?|James Gordon;Harvey Bullock;Lucius Fox;Alfred Pennyworth|Jego córka Barbara jest Batgirl.|Which Gotham police commissioner is Batman's ally?|=|His daughter Barbara is Batgirl.
+1|W jakim królestwie rządzi Aquaman?|Atlantyda;Asgard;Wakanda;Themyscira|Leży ono na dnie oceanu.|Which kingdom does Aquaman rule?|Atlantis;Asgard;Wakanda;Themyscira|It lies at the bottom of the ocean.
+1|Jak nazywa się pomocnik Batmana?|Robin;Speedy;Aqualad;Kid Flash|To imię nosiło już kilka osób.|What is Batman's sidekick called?|=|Several people have held the name.
+1|Kto jest ukochanym Harley Quinn w jej pierwszych historiach?|Joker;Pingwin;Bane;Człowiek-Zagadka|Później Harley odchodzi od niego.|Who does Harley Quinn love in her earliest stories?|Joker;The Penguin;Bane;The Riddler|Harley later leaves him.
+2|Jak nazywa się miasto Flasha (Barry'ego Allena)?|Central City;Star City;Coast City;Metropolis|Coast City to miasto Hala Jordana.|Which city does the Flash (Barry Allen) protect?|=|Coast City is Hal Jordan's city.
+2|Jak naprawdę nazywa się Flash ze Srebrnej Ery?|Barry Allen;Wally West;Jay Garrick;Bart Allen|Jay Garrick był pierwszym Flashem z 1940 roku.|What is the real name of the Silver Age Flash?|=|Jay Garrick was the first Flash, in 1940.
+2|Kto wygrał Oscara za rolę Jokera jako pierwszy?|Heath Ledger;Joaquin Phoenix;Jack Nicholson;Jared Leto|Nagrodę przyznano pośmiertnie.|Who was first to win an Oscar for playing the Joker?|=|The award was posthumous.
+2|Kto jest matką Wonder Woman?|Hipolita;Antiope;Hera;Circe|To królowa Amazonek.|Who is Wonder Woman's mother?|Hippolyta;Antiope;Hera;Circe|She is queen of the Amazons.
+2|Gdzie znajduje się więzienie Belle Reve?|W Luizjanie;W Gotham;Na Alasce;Na Księżycu|Trzymani są tam członkowie Legionu Samobójców.|Where is Belle Reve prison?|Louisiana;Gotham;Alaska;The Moon|Suicide Squad members are held there.
+3|Kto napisał scenariusz komiksu „Batman: Rok pierwszy”?|Frank Miller;Alan Moore;Jeph Loeb;Bob Kane|Rysował David Mazzucchelli.|Who wrote "Batman: Year One"?|=|David Mazzucchelli drew it.
+3|Jaki dyrygent i kompozytor napisał motyw do „Supermana” z 1978?|John Williams;Danny Elfman;Hans Zimmer;Jerry Goldsmith|Danny Elfman napisał motyw Batmana z 1989.|Who composed the theme for the 1978 "Superman"?|=|Danny Elfman wrote the 1989 Batman theme.
+3|Kto stworzył Supermana?|Jerry Siegel i Joe Shuster;Bob Kane i Bill Finger;Joe Simon i Jack Kirby;Stan Lee i Steve Ditko|Wymyślili go jako nastolatkowie z Cleveland.|Who created Superman?|Jerry Siegel and Joe Shuster;Bob Kane and Bill Finger;Joe Simon and Jack Kirby;Stan Lee and Steve Ditko|They devised him as teenagers in Cleveland.
+3|Jak nazywa się miasteczko goryli w świecie Flasha?|Gorilla City;Kandor;Bludhaven;Ivy Town|Pochodzi stamtąd Gorilla Grodd.|What is the gorillas' city in the Flash's world?|=|Gorilla Grodd comes from there.

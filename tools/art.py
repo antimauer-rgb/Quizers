@@ -67,8 +67,9 @@ ART = {
   g('<path d="M246 66c62-12 116 26 110 74-4 30-34 20-46 36-10 14 8 32-16 40-52 14-106-22-108-76-2-38 24-68 60-74z" fill="url(#w)"/><circle cx="238" cy="104" r="14" fill="url(#c)"/><circle cx="278" cy="90" r="14" fill="url(#y)"/><circle cx="318" cy="110" r="14" fill="url(#t)"/><circle cx="224" cy="142" r="14" fill="url(#v)"/>')
   + g('<path d="M56 154c50-18 96-10 134 14v90c-38-22-84-28-134-12z" fill="url(#w)"/><path d="M324 154c-50-18-96-10-134 14v90c38-22 84-28 134-12z" fill="url(#w)"/><path d="M190 168v90" stroke="#8f80cf" stroke-width="5"/><g stroke="#8f80cf" stroke-width="5" stroke-linecap="round" fill="none" opacity=".7"><path d="M78 176c30-6 60-2 90 12M78 198c30-6 60-2 90 12M78 220c30-6 60-2 90 12M302 176c-30-6-60-2-90 12M302 198c-30-6-60-2-90 12"/></g>')
   + g('<path d="M62 52c62 0 106 34 114 104-54 0-96-34-114-104z" fill="url(#c)"/><path d="M76 64c42 30 76 74 116 142" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>')),
-"heroes": ("#e2344a", "#2a0d5e",
-  g(logo("marvel", 60, 36, 280, 113)) + g(logo("dc", 60, 164, 104, 104)) + g(logo("star-wars", 180, 168, 160, 97))),
+"marvel": ("#e2344a", "#3d0a3a", g(logo("marvel", 50, 84, 300, 120))),
+"dc": ("#2a7de0", "#101050", g(logo("dc", 100, 50, 200, 200))),
+"starwars": ("#4a4a78", "#07070f", g(logo("star-wars", 70, 70, 260, 158))),
 "brands": ("#2aa7d8", "#2c1470",
   g('<rect x="70" y="60" width="116" height="116" rx="28" fill="url(#c)"/><path d="m108 92 52 26-52 28z" fill="#fff"/>')
   + g('<rect x="214" y="60" width="116" height="116" rx="28" fill="url(#t)"/><circle cx="258" cy="118" r="25" fill="none" stroke="#fff" stroke-width="11"/><circle cx="288" cy="118" r="25" fill="none" stroke="#fff" stroke-width="11"/>')

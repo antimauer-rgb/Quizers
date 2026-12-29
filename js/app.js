@@ -2,6 +2,8 @@ import { t, lang, setLang } from "./i18n.js";
 import * as db from "./db.js";
 import * as auth from "./auth.js";
 import { newGame, answer, SECONDS } from "./quiz.js";
+import { createDuel } from "./duel.js";
+import { squareJpeg } from "./avatar.js";
 
 const view = document.getElementById("view");
 const nav = document.getElementById("nav");
@@ -32,6 +34,12 @@ const toast = (msg) => {
 };
 const catById = (id) => categories.find((c) => c.id === id);
 const art = (c) => `assets/categories/${c.image}`;
+/** Round picture of a player; without one, the first letter of the nickname. */
+const avatar = (player, big = false) => {
+  const cls = big ? "avatar big-avatar" : "avatar";
+  if (player?.avatar) return h("img", { class: cls, src: db.avatarUrl(player.avatar), alt: "" });
+  return h("span", { class: cls, "aria-hidden": "true" }, player ? [...player.nickname][0].toUpperCase() : "?");
+};
 const stopTimer = () => { clearInterval(timer); timer = 0; };
 
 async function json(url) {
@@ -50,11 +58,11 @@ function renderNav() {
     onclick: () => { setLang(lang === "pl" ? "en" : "pl"); renderNav(); route(true); },
   }, lang === "pl" ? "EN" : "PL");
   const links = auth.currentUser()
-    ? [["#/", "play"], ["#/ranking", "ranking"], ["#/stats", "stats"], !db.demo && ["#/account", "account"]]
+    ? [["#/", "play"], ["#/duel", "duel"], ["#/ranking", "ranking"], ["#/stats", "stats"], !db.demo && ["#/account", "account"]]
     : [];
   nav.replaceChildren(
     ...links.filter(Boolean).map(([href, key]) =>
-      h("a", { href, "aria-current": (location.hash || "#/") === href ? "page" : null }, t(key))),
+      h("a", { href, "aria-current": (location.hash || "#/").replace(/^#\/room.*/, "#/duel") === href ? "page" : null }, t(key))),
     langBtn,
   );
 }
@@ -88,6 +96,7 @@ function authScreen(mode = "login") {
     google,
     h("form", { onsubmit: submit }, nick, email, pass,
       h("button", { class: "btn" }, t(register ? "register" : "login"))),
+    h("button", { class: "btn ghost", type: "button", onclick: () => run(() => auth.signInGuest(() => route())) }, t("guest")),
     h("button", { class: "link", onclick: () => authScreen(register ? "login" : "register") }, t(register ? "haveAccount" : "noAccount")),
     !register && h("button", { class: "link", onclick: () => run(async () => {
       if (!email.value) return toast(t("needEmail"));
@@ -108,21 +117,53 @@ function passwordForm() {
 }
 
 async function accountScreen() {
-  const id = auth.currentUser().id;
+  const user = auth.currentUser();
+  const id = user.id;
+  if (user.localGuest) {
+    return show(h("section", { class: "auth card" },
+      h("h1", {}, user.nickname),
+      h("p", { class: "muted" }, t("guestLocal")),
+      h("button", { class: "btn", onclick: () => auth.signOut(() => route()) }, t("guestLeave"))));
+  }
   const nick = h("input", { required: true, minlength: 2, maxlength: 24, "aria-label": t("nickname") });
-  nick.value = await db.getNickname(id);
+  const profile = await db.getProfile(id);
+  nick.value = profile.nickname;
   if (location.hash !== "#/account") return;
   show(h("section", { class: "auth card" },
     h("h1", {}, t("account")),
-    h("p", { class: "muted" }, auth.currentUser().email),
+    avatarPicker(id, profile),
+    h("p", { class: "muted" }, user.is_anonymous ? t("guestOnline") : user.email),
     h("form", { onsubmit: async (e) => {
       e.preventDefault();
       try { await db.setNickname(id, nick.value.trim()); toast(t("saved")); }
       catch (err) { toast(err.message); }
     } }, h("label", {}, t("nickname"), nick), h("button", { class: "btn" }, t("save"))),
-    passwordForm(),
+    !user.is_anonymous && passwordForm(),
     h("button", { class: "btn ghost", onclick: () => auth.signOut() }, t("logout")),
   ));
+}
+
+function avatarPicker(id, profile) {
+  const box = h("div", { class: "picker" });
+  const change = async (makeBlob) => {
+    box.inert = true;
+    try {
+      let blob = null;
+      try { blob = await makeBlob(); } catch { return toast(t("badImage")); }
+      profile.avatar = await db.setAvatar(id, blob, profile.avatar);
+      toast(t("saved"));
+      draw();
+    } catch (e) { toast(e.message || t("error")); }
+    finally { box.inert = false; }
+  };
+  const draw = () => {
+    const file = h("input", { type: "file", accept: "image/*", hidden: true, onchange: () => file.files[0] && change(() => squareJpeg(file.files[0])) });
+    box.replaceChildren(avatar(profile, true), file,
+      h("button", { class: "btn ghost", onclick: () => file.click() }, t("pickAvatar")),
+      profile.avatar ? h("button", { class: "link", onclick: () => change(async () => null) }, t("removeAvatar")) : "");
+  };
+  draw();
+  return box;
 }
 
 /* ---------- game screens ---------- */
@@ -178,13 +219,14 @@ function question() {
       h("span", {}, `${catById(game.category).name[lang]} · ${game.index + 1} ${t("of")} ${game.rounds.length}`),
       h("strong", {}, `${game.score} ${t("points")}`)),
     h("div", { class: "timer" }, bar),
+    game.duel?.rivalBar,
     round.q.image && h("img", { src: round.q.image, alt: "", class: "logo-q", width: 150, height: 150 }),
     h("h2", {}, text.q),
     h("div", { class: "answers" }, buttons),
     done && h("div", { class: "feedback", role: "status" },
       h("strong", {}, t(done.ok ? "correct" : done.choice < 0 ? "timeout" : "wrong")),
       h("p", {}, text.explain),
-      h("button", { class: "btn", onclick: next }, t(game.index + 1 < game.rounds.length ? "next" : "finish"))),
+      !game.duel && h("button", { class: "btn", onclick: next }, t(game.index + 1 < game.rounds.length ? "next" : "finish"))),
     h("button", { class: "link", onclick: () => { game = null; location.hash = "#/"; route(); } }, t("quit")),
   ));
 
@@ -203,6 +245,7 @@ function choose(i) {
   stopTimer();
   answer(game, i, game.deadline - Date.now());
   question();
+  game.duel?.answered(game, next);
 }
 
 function next() {
@@ -214,7 +257,25 @@ function next() {
   result();
 }
 
+const review = (g) => [
+  h("h2", {}, t("review")),
+  h("ol", { class: "review" }, g.rounds.map((r, i) => g.answers[i] &&
+    h("li", { class: g.answers[i].ok ? "good" : "bad" },
+      r.q.image ? h("img", { src: r.q.image, alt: "", class: "logo-s", width: 44, height: 44 }) : h("strong", {}, r.q[lang].q),
+      h("span", {}, r.q[lang].answers[r.q.correct]),
+      h("small", {}, r.q[lang].explain)))),
+];
+
+const duel = createDuel({
+  h, show, toast, bank, review, avatar,
+  categories: () => categories,
+  catName: (id) => catById(id)?.name[lang] ?? id,
+  stop: stopTimer,
+  play: (g) => { game = g; if (g.finished) result(); else question(); },
+});
+
 function result() {
+  if (game.duel) return game.duel.result();
   const c = catById(game.category);
   if (!game.saved) {
     game.saved = true;
@@ -228,12 +289,7 @@ function result() {
     h("div", { class: "row" },
       h("button", { class: "btn", onclick: () => start(c, game.level) }, t("again")),
       h("button", { class: "btn ghost", onclick: () => { game = null; location.hash = "#/"; route(); } }, t("others"))),
-    h("h2", {}, t("review")),
-    h("ol", { class: "review" }, game.rounds.map((r, i) =>
-      h("li", { class: game.answers[i].ok ? "good" : "bad" },
-        r.q.image ? h("img", { src: r.q.image, alt: "", class: "logo-s", width: 44, height: 44 }) : h("strong", {}, r.q[lang].q),
-        h("span", {}, r.q[lang].answers[r.q.correct]),
-        h("small", {}, r.q[lang].explain)))),
+    review(game),
   ));
 }
 
@@ -253,8 +309,10 @@ async function rankingScreen(category = "") {
     select,
     rows.length
       ? table(["#", t("player"), t("points"), t("games")], rows.map((r, i) =>
-          h("tr", { class: r.is_me ? "me" : null }, [i + 1, r.nickname, r.points, r.games].map((x) => h("td", {}, String(x))))))
-      : h("p", { class: "muted" }, t(db.demo ? "demoRank" : "empty")),
+          h("tr", { class: r.is_me ? "me" : null }, 
+            h("td", {}, String(i + 1)), h("td", {}, h("div", { class: "who" }, avatar(r), h("span", {}, r.nickname))),
+            h("td", {}, String(r.points)), h("td", {}, String(r.games)))))
+      : h("p", { class: "muted" }, t(db.isLocal() ? "demoRank" : "empty")),
   ));
 }
 
@@ -279,16 +337,28 @@ async function statsScreen() {
 }
 
 /* ---------- router ---------- */
+const INVITE_KEY = "quizers.invite";
 async function route(keepGame = false) {
   stopTimer();
   renderNav();
-  if (!auth.currentUser()) return authScreen();
+  const [, page, id] = (location.hash || "#/").split("/");
+  if (!auth.currentUser()) {
+    duel.leave();
+    // Google and e-mail links come back without the hash, so an invitation is remembered.
+    if (page === "room") localStorage.setItem(INVITE_KEY, id);
+    return authScreen();
+  }
+  const invite = localStorage.getItem(INVITE_KEY);
+  localStorage.removeItem(INVITE_KEY);
+  if (invite && page !== "room") { location.hash = `#/room/${invite}`; return; }
   if (auth.isRecovering()) return show(h("section", { class: "auth card" }, h("h1", {}, t("newPassword")), passwordForm()));
   if (keepGame === true && game) return game.finished ? result() : question();
   game = null;
-  const [, page, id] = (location.hash || "#/").split("/");
+  duel.leave();
   try {
     if (page === "cat" && catById(id)) categoryScreen(catById(id));
+    else if (page === "duel") duel.lobby();
+    else if (page === "room" && id) await duel.enter(id);
     else if (page === "ranking") await rankingScreen();
     else if (page === "stats") await statsScreen();
     else if (page === "account" && !db.demo) await accountScreen();

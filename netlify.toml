@@ -7,4 +7,4 @@
     X-Content-Type-Options = "nosniff"
     X-Frame-Options = "DENY"
     Referrer-Policy = "strict-origin-when-cross-origin"
-    Content-Security-Policy = "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src 'self' https://hepfsnxxtwgixhafrpaf.supabase.co"
+    Content-Security-Policy = "default-src 'self'; img-src 'self' data: https://hepfsnxxtwgixhafrpaf.supabase.co; style-src 'self' 'unsafe-inline'; connect-src 'self' https://hepfsnxxtwgixhafrpaf.supabase.co"

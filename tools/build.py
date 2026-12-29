@@ -13,7 +13,8 @@ CATS = [
     ("history", "Historia", "History"), ("geography", "Geografia", "Geography"),
     ("science", "Nauka", "Science"), ("nature", "Przyroda", "Nature"),
     ("technology", "Technologia", "Technology"), ("sport", "Sport", "Sport"),
-    ("film", "Film i seriale", "Film & TV"), ("heroes", "Marvel, DC i spółka", "Marvel, DC & co."),
+    ("film", "Film i seriale", "Film & TV"), ("marvel", "Marvel", "Marvel"),
+    ("dc", "DC", "DC"), ("starwars", "Star Wars", "Star Wars"),
     ("brands", "Zgadnij logo", "Guess the logo"), ("music", "Muzyka", "Music"),
     ("literature", "Literatura i sztuka", "Books & art"), ("general", "Wiedza ogólna", "General knowledge"),
 ]
